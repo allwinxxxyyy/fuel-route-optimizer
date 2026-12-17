@@ -1,0 +1,679 @@
+OPIS ID,Record count,Different locations,Different prices,Different names,Locations,Names,Prices
+20,2,1,1,2,"i-8, exit 119 & sr-85, gila bend, AZ",pilot #1243 | pilot travel center #1243,3.899
+105,6,1,6,1,"i-75, exit 144-b, bridgeport, MI",ta saginaw i 75 travel center,3.269 | 3.289 | 3.299 | 3.339 | 3.399 | 3.429
+128,3,1,3,1,"i-57 & i-70, exit 159, effingham, IL",the effingham chrome shop,3.349 | 3.399 | 3.549
+135,3,1,3,1,"i-80, exit 27, atkinson, IL",loves travel stop #766,3.389 | 3.449 | 3.589
+159,2,1,1,2,"i-10, exit 343, jacksonville, FL",pilot travel center #87 | pilot travel centers #87,3.859
+203,2,1,2,2,"i-80/94, exit 2, highland, IN",pilot travel center #31 | pilot travel centers #31,3.799 | 3.829
+235,2,1,2,2,"i-75, exit 358, ocala, FL",pilot travel center #92 | pilot travel centers #92,3.359 | 3.41233333
+269,5,1,5,1,"i-75, exit 15, monroe, MI",pilot travel centers #24,3.249 | 3.299 | 3.349 | 3.439 | 3.559
+358,4,1,4,1,"i-81n, exit 2w & i-81s, exit 3, binghamton, NY",ta binghamton travelcenter,3.689 | 3.699 | 3.739 | 3.769
+368,2,1,2,1,"i-87, exit 16, gansevoort, NY",wilton travel plaza,3.749 | 3.799
+509,2,1,1,2,"i-10, exit 140b, van horn, TX",loves travel stop #256 | loves travel stops #256,3.649
+557,4,1,4,1,"i-80, exit 73, peru, IL",sapp bros travel center,3.289 | 3.389 | 3.449 | 3.589
+572,2,1,2,2,"i-69, exit 309a, fort wayne, IN",pilot travel center #881 | pilot travel centers #881,3.879 | 3.899
+586,2,1,2,1,"i-82, exit 80, prosser, WA",ameristar travel plaza #120,4.399 | 4.559
+629,6,1,6,1,"tch-16, edmonton, AB",flying j #850,4.39625375 | 4.39722401 | 4.3981947 | 4.39948962 | 4.40630048 | 4.40695023
+659,6,1,6,1,"hwy 2 south, nanton, AB",flying j #869,4.39948962 | 4.59114784 | 4.59216111 | 4.59317483 | 4.60163996 | 4.60231851
+855,3,1,3,1,"us-41 & sr-137, north chicago, IL",speedway #7459,3.289 | 3.379 | 3.499
+906,2,1,2,2,"i-40, exit 280, west memphis, AR",pilot travel center #429 | pilot travel centers #429,3.291 | 3.499
+977,2,1,1,2,"i-10, exit 17, quartzsite, AZ",pilot travel center #328 | pilot travel centers #328,3.959
+1028,2,1,2,1,"i-495, exit 4 & sr-9, new castle, DE",four states truck stop,3.399 | 3.449
+1043,2,1,2,2,"i-75 exit 414  & us-41, lake city, FL",one9 #1401 | shell dba one9 #1401,3.244 | 3.259
+1075,2,1,2,2,"i-16 /sr-404, exit 51 & us-441, dublin, GA",pilot travel center #68 | pilot travel centers #68,3.399 | 3.43233333
+1128,4,1,4,1,"i-94/us-41, exit 1, wadsworth, IL",ta chicago north travel center,3.769 | 3.779 | 3.819 | 3.879
+1136,3,1,3,1,"i-74, exit 206, oakwood, IL",pilot travel center #171,3.399 | 3.499 | 3.599
+1149,2,1,1,2,"i-70, exit 96, greenfield, IN",pilot travel center #30 | pilot travel centers #30,3.959
+1158,2,1,2,2,"us-30  & sr-49, valparaiso, IN",pilot travel center #36 | pilot travel centers #36,3.859 | 3.869
+1204,4,1,4,1,"i-70 & i-57, exit 159, effingham, IL",petro stopping center #321,3.349 | 3.399 | 3.439 | 3.549
+1208,2,1,2,1,"us-131, kalamazoo, MI",d avenue fuel plaza,3.099 | 3.499
+1210,2,1,2,1,"i-94, exit 56 & sr-51, paw paw, MI",roadhawk travel center,3.559 | 3.599
+1560,2,1,2,1,"us-20 & sr-5, irving, NY",cattrez,2.899 | 2.999
+1599,2,1,2,1,"i-81, exit 10, mc graw, NY",onvo travel plaza,3.439 | 3.459
+1653,2,1,2,1,"i-55, exit 289, chicago, IL",road ranger #187,3.569 | 3.599
+1669,2,1,2,1,"i-90, exit 28, fultonville, NY",betty beavers truckstop,3.149 | 3.189
+1773,3,1,3,1,"us-131, exit 120 & sr-46, howard city, MI",m-46 auto truck plaza,3.099 | 3.199 | 3.599
+1829,2,1,2,2,"sr- 60 & fl turnpike, exit 193, okeechobee, FL",pilot travel center #96 | pilot travel centers #96,3.699 | 3.719
+1866,2,1,2,1,"i-94, exit 29, benton harbor, MI",pri mart fuel center,3.499 | 3.799
+1873,2,1,2,1,"us-12 & us-31, exit 3, niles, MI",jds truckstop,3.749 | 3.849
+1944,2,1,1,2,"i-77, exit 1 & sr-620, lambsburg, VA",loves travel stop #399 | loves travel stops #399,3.589
+1976,2,1,2,1,"i-90, exit 276, spokane, WA",one9 #963,3.959 | 3.989
+2219,2,1,1,2,"i-85, exit 129, braselton, GA",pilot travel center #66 | pilot travel centers #66,3.27233333
+2227,2,1,2,1,"sr-59, naperville, IL",speedway #7448,3.299 | 3.359
+2640,2,1,2,1,"i-64, exit 50 & sr-127, nashville, IL",little nashville,3.299 | 3.399
+2772,2,1,1,2,"i- 80, exit 144; i-69, exit 357, fremont, IN",pilot travel center #29 | pilot travel centers #29,3.899
+2883,2,1,2,2,"i-75, exit 341 & cr-484, ocala, FL",pilot travel center #293 | pilot travel centers #293,3.359 | 3.41233333
+2923,2,1,2,2,"i-95, exit 104 & sr-207, ruther glen, VA",loves travel stop #435 | loves travel stops #435,3.589 | 3.611
+3221,2,1,2,2,"us-67, exit 55 & us-64/us-167 & sr-367, bald knob, AR",pilot #1440 | southern travel plaza,3.391 | 3.399
+3227,2,1,1,2,"i-26 & us-17, exit 199, summerville, SC",mr fuel dba one9 #64 | one9 mr fuel #64,3.219
+3432,2,1,2,2,"i-65, exit 201 & us-231, remington, IN",pilot travel center #34 | pilot travel centers #34,3.659 | 3.709
+3471,2,1,2,2,"i-16, exit 160, savannah, GA",mr fuel dba one9 #72 | one9 mr fuel #72,3.119 | 3.13233333
+3614,2,1,1,2,"i-80/90, exit 72 & us-31, south bend, IN",pilot travel center #35 | pilot travel centers #35,3.799
+3688,2,1,2,1,"i-94, exit 243 & sr-29, new baltimore, MI",speedway #2314,3.559 | 3.579
+3868,2,1,2,1,"us-13, greenwood, DE",shore stop #279,3.239 | 3.259
+3964,2,1,2,1,"i-94, exit 66, mattawan, MI",speedway #6604,3.489 | 3.499
+4035,2,1,2,2,"i-40,  exit 84, russellville, AR",pilot travel center #430 | pilot travel centers #430,3.375 | 3.399
+4080,2,1,1,2,"us-41, miami, FL",pilot travel centers #874 | shell dba pilot dealer #874,3.699
+4204,2,1,2,2,"i-59, exit 4, rising fawn, GA",pilot travel center #415 | pilot travel centers #415,3.819 | 3.859
+4223,4,1,4,1,"i-90, exit 48a, corfu, NY",ta pembroke travel center,3.829 | 3.839 | 3.889 | 3.939
+4332,4,1,4,2,"i-57, exit 283 & us-24, gilman, IL",pilot travel center #468 | pilot travel centers #468,3.399 | 3.439 | 3.459 | 3.559
+4482,2,1,2,2,"i-84, exit 54(federal way), boise, ID",flying j fuel stop #777 | flying j travel plaza #777,3.76566666 | 3.809
+4528,3,1,3,1,"us-97 alt, wenatchee, WA",wenatchee valley truck stop,4.089 | 4.119 | 4.199
+4563,6,1,3,2,"i-55/i-74/us-51, exit 160 & us-150/sr-9, bloomington, IL",pilot travel center #299 | pilot travel centers #299,3.399 | 3.499 | 3.599
+4568,2,1,2,1,"i-90, exit 28, fultonville, NY",onvo travel plaza,3.159 | 3.199
+4620,2,1,2,2,"i-75, exit 329 & sr-44, wildwood, FL",pilot travel center #95 | pilot travel centers #95,3.22566666 | 3.319
+4637,4,1,2,2,"i-55, exit 126 & sr-10, lincoln, IL",pilot travel center #514 - thorntons #369 | thorntons #369 dba pilot travel center #514,3.399 | 3.499
+4642,2,1,2,1,"i-70, exit 147 & sr-1, marshall, IL",marshal junction,3.199 | 3.399
+4644,2,1,2,1,"i-80, exit 145a, mokena, IL",circle k #4706703,3.339 | 3.399
+4762,4,1,4,1,"i-75, exit 15, monroe, MI",ta monroe travel center,3.249 | 3.299 | 3.349 | 3.369
+4818,2,1,2,2,"i-84 & us-20, exit 95, mountain home, ID",pilot travel center #350 | pilot travel centers #350,3.759 | 3.799
+4858,2,1,2,2,"i-135, exit 31, newton, KS",pilot dealer #1346 | pilot travel center #1346,3.3115 | 3.409
+4860,2,1,1,2,"i-74, exit 32 & sr-17, woodhull, IL",pilot travel center #476 | pilot travel centers #476,3.899
+4885,6,1,2,1,"i-70, exit 45, greenville, IL",loves travel stop #384,3.689 | 3.749
+5297,3,1,3,1,"i-90,  exit 179 & i-90 bus/sr-17, moses lake, WA",ernies truck stop,3.949 | 3.999 | 4.179
+5414,2,1,1,2,"i-10 ,exit 200 & sr-84, eloy, AZ",one9 #1216 | pride travel center dba one9 #1216,3.199
+5422,2,1,2,1,"i-57, exit 283 & us-24, gilman, IL",k and h truck plaza,3.099 | 3.159
+5479,2,1,1,2,"i-75, exit 161, punta gorda, FL",pilot travel center #94 | pilot travel centers #94,3.799
+5537,5,1,5,1,"i-57/i-64, exit 95 & sr-15, mount vernon, IL",hucks travel center #51 dba flying j #889,3.359 | 3.399 | 3.459 | 3.499 | 3.599
+5670,3,1,3,1,"i-57 & i-64, exit 95, mount vernon, IL",ta mount vernon travel center,3.449 | 3.499 | 3.539
+5700,3,1,3,1,"us-131 bus, big rapids, MI",beacon & bridge #18,3.319 | 3.339 | 3.559
+5739,5,1,5,1,"i-75, exit 18, monroe, MI",pilot travel centers #284,3.249 | 3.299 | 3.399 | 3.439 | 3.559
+5754,2,1,2,1,"i-69, exit 105 & sr-52, perry, MI",road trip oasis perry,3.699 | 3.799
+5771,2,1,2,1,"i-94, exit 12, sawyer, MI",dunes auto truck plaza,3.499 | 3.599
+5830,3,1,3,1,"i-94, exit 115, marshall, MI",115 truckstop #5001,3.429 | 3.499 | 3.589
+5842,3,1,3,1,"i-57,  exit 335, monee, IL",petro stopping center #6367,3.399 | 3.459 | 3.499
+5999,2,1,2,2,"i-30, exit 78 & sr-7, arkadelphia, AR",pilot travel center #492 | pilot travel stop #492,3.499 | 3.559
+6018,5,1,5,1,"i-55, i-74 & i-39 , exit 160, bloomington, IL",ta bloomington travel center,3.449 | 3.539 | 3.599 | 3.619 | 3.649
+6057,2,1,2,2,"i-70/us-40, exit 252, salina, KS",pilot travel center #903 | pilot travel centers #903,3.759 | 3.779
+6164,2,1,2,2,"i-80/us-6, exit 284, walcott, IA",pilot travel center #268 | pilot travel centers #268,3.859 | 3.88566666
+6172,2,1,2,1,"i-96, exit 77, portland, MI",speedway #2319,3.549 | 3.699
+6173,4,1,4,1,"i-94, exit 167, dexter, MI",pilot travel centers #21,3.579 | 3.599 | 3.649 | 3.659
+6275,3,1,3,1,"i-90, exit 34, north bend, WA",ta seattle east travel center,3.859 | 3.899 | 3.959
+6374,5,1,5,1,"i-90 &  us-20, hampshire, IL",ta elgin west travel center,3.459 | 3.469 | 3.499 | 3.539 | 3.599
+6393,2,1,1,2,"i-64, exit 92, leavenworth, IN",pilot travel center #478 | pilot travel centers #478,3.959
+6659,2,1,2,1,"us-41, gurnee, IL",gurnee truck stop,3.289 | 3.379
+6760,2,1,2,1,"i-87, exit 32, lewis, NY",betty beavers truckstop,3.619 | 3.719
+6986,2,1,1,2,"i-5, exit 136b, sr-509, tacoma, WA",loves travel stop #448 | loves travel stops #448,4.589
+6987,3,1,3,1,"i-90, exit 109 & us-97, ellensburg, WA",one9 #965,3.839 | 3.859 | 3.899
+6994,5,1,5,1,"i-90, exit 286, spokane, WA",flying j franchise #967,3.929 | 3.999 | 4.029 | 4.059 | 4.159
+7173,2,1,2,1,"sr-17, exit 66, apalachin, NY",speedway #9954,3.999 | 4.099
+7179,2,1,2,1,"i-90, exit 52e, buffalo, NY",jims truck plaza,3.659 | 3.799
+7197,2,1,2,1,"i-90, exit 42, phelps, NY",7-eleven #35115,4.019 | 4.049
+7212,2,1,2,1,"i-90 & rte 22, exit b-3, canaan, NY",onvo travel plaza,3.399 | 3.439
+7213,2,1,2,1,"i-90, exit 58, irving, NY",seneca one stop,2.899 | 2.999
+7216,2,1,2,1,"sr-17, exit 63, nichols, NY",onvo travel plaza - lounsberry,3.399 | 3.439
+7220,2,1,2,1,"us-9w/sr-32, glenmont, NY",cumberland farms #001662,3.749 | 3.799
+7282,2,1,2,1,"i-87, exit 17n & us-9, fort edward, NY",alltown fresh,3.759 | 3.779
+7327,3,1,3,1,"i-69,exit 25 & sr-60, tekonsha, MI",ta tekonsha,3.589 | 3.599 | 3.699
+7332,5,1,5,1,"i-75, exit 32a, trenton, MI",flying j #895,3.249 | 3.299 | 3.349 | 3.439 | 3.559
+7335,2,1,2,1,"i-94, exit 12, sawyer, MI",ta sawyer travel center,3.689 | 3.699
+7337,4,1,4,1,"i-94, exit 104, battle creek, MI",ta battle creek,3.979 | 3.989 | 3.999 | 4.039
+7398,2,1,2,2,"i-80, exit 142 & us-65, altoona, IA",flying j #913 | flying j travel plaza #913,3.34233333 | 3.35566666
+7406,2,1,2,2,"i-29, exit 143, sioux city, IA",pilot #594 | pilot travel center #594,3.60566666 | 3.699
+7410,2,1,2,2,"i-35 & i-80, exit 126, urbandale, IA",pilot travel center #373 | pilot travel centers #373,3.34233333 | 3.35566666
+7457,4,1,4,1,"i-57 & i-70, exit 160, effingham, IL",ta effingham travel center,3.349 | 3.399 | 3.439 | 3.549
+7466,2,1,1,2,"i-57, exit 54b & sr-13, marion, IL",pilot #595 | pilot travel center #595,3.759
+7469,4,1,4,2,"i-70/i-55, exit 4 & sr-203, east saint louis, IL",pilot travel center #313 | pilot travel centers #313,3.379 | 3.439 | 3.579 | 3.699
+7471,2,1,2,1,"i-55, exit 145 & us-136, mc lean, IL",road ranger #185,3.349 | 3.449
+7492,2,1,1,2,"i-85, exit 70, cusseta, AL",mobil dba one9 #1365 | one9 #1365,2.999
+7546,2,1,1,2,"i-95, exit 93 & sr-216, north stonington, CT",pilot travel centers #882 | shell dba pilot dealer #882,4.299
+7615,2,1,2,2,"i-40, exit 292, holbrook, AZ",hopi travel plaza | hopi travel plaza conoco dba one9 #1270,3.139 | 3.219
+7636,2,1,2,2,"i-20 & i-59, exit 76, tuscaloosa, AL",pilot travel center #76 | pilot travel centers #76,2.999 | 3.099
+7708,2,1,1,2,"i-75, exit 139, fort myers, FL",pilot travel center #352 | pilot travel centers #352,3.799
+9485,2,1,2,2,"i-20, exit 26, villa rica, GA",pilot #4559 | pilot travel center #4559,3.389 | 3.449
+9808,4,1,4,1,"i-94, exit 167, dexter, MI",ta ann arbor travel center,3.499 | 3.629 | 3.649 | 3.699
+9855,2,1,1,2,"i-65, exit 95, whiteland, IN",pilot travel center #37 | pilot travel centers #37,3.959
+9862,2,1,2,2,"i-80, exit 6, gary, IN",pilot travel center #271 | pilot travel centers #271,3.799 | 3.829
+10057,2,1,1,2,"i-465, exit 4, indianapolis, IN",flying j travel plaza #649 | flying j travelplaza #649,3.899
+10101,2,1,1,2,"i-20, exit 194, augusta, GA",pilot travel center #65 | pilot travel centers #65,3.859
+10126,2,1,1,2,"i-65, exit 16 & memphis rd, memphis, IN",pilot travel center #152 | pilot travel centers #152,3.959
+10157,2,1,2,1,"us-131, exit 72, byron center, MI",j and  h oil,3.499 | 3.599
+10161,2,1,2,1,"i-69, exit 87, dewitt, MI",speedway #8740,3.599 | 3.759
+20129,6,1,6,1,"highway 2, exit 251, calgary, AB",flying j #848- road king truck,4.39625375 | 4.39722401 | 4.3981947 | 4.39948962 | 4.40630048 | 4.40695023
+44228,3,1,3,1,"i-69, exit 184 & sr-19, memphis, MI",i-69 truckstop travel center,3.499 | 3.549 | 3.599
+52048,2,1,2,2,"i-10, exit 13 & cr-30, theodore, AL",pilot travel center #302 | pilot travel centers #302,3.159 | 3.199
+52112,3,1,3,1,"sr-149, fort ann, NY",srokas service center,3.799 | 3.899 | 3.999
+52142,4,1,4,1,"i-94 & baker rd, exit 167, dexter, MI",pilot travel centers #296,3.499 | 3.579 | 3.649 | 3.659
+52145,2,1,1,2,"i-465/i-74/us-52/us-40/sr-67, exit 4 & sr-37, indianapolis, IN",pilot travel center #318 | pilot travel centers#318,3.899
+52153,3,1,2,2,"i-94 & russell rd, exit 1, wadsworth, IL",pilot #1412 | pilot travel center #1412,3.769 | 3.829
+52163,2,1,2,2,"i-75, exit 296, cartersville, GA",pilot travel center #67 | pilot travel centers #67,3.549 | 3.56566666
+52239,2,1,2,2,"i-75, exit 60, tifton, GA",pilot travel center #192 | pilot travel centers #192,3.599 | 3.619
+52255,2,1,2,1,"i-55, exit 267 & sr-53, bolingbrook, IL",greater chicago i 55,3.319 | 3.609
+52458,2,1,2,2,"i-40, exit 161 & sr-391, north little rock, AR",pilot travel center #332 | pilot travel centers #332,3.237 | 3.239
+52469,2,1,2,2,"us-287/us-82/sr-79 & us-281, wichita falls, TX",loves travel stop #269 | loves travel stops #269,3.123 | 3.149
+52474,3,1,3,1,"i-94, exit 104, battle creek, MI",pilot travel centers #17,3.959 | 3.979 | 3.999
+52493,6,1,6,1,"hwy-401, exit 53b & hwy 1, belleville, ON",10 acre truckstop,3.36857692 | 3.39469036 | 3.42178332 | 3.45114834 | 3.45750874 | 3.48592833
+52512,2,1,2,2,"i-20, exit 349, ranger, TX",loves travel stop #270 | loves travel stops #270,3.189 | 3.213
+52539,2,1,1,2,"i-285 , exit 51, atlanta, GA",pilot travel center #331 | pilot travel centers #331,3.599
+52541,3,1,3,1,"us-2/us-41, rapid river, MI",pantry truckstop,3.319 | 3.399 | 3.499
+52551,2,1,1,2,"i-10, exit 142 & sr-71, marianna, FL",pilot travel center #374 | pilot travel centers #374,3.599
+52577,2,1,1,2,"i-29 & i-80, exit 1b, council bluffs, IA",pilot travel center #329 | pilot travel centers #329,3.659
+52580,2,1,2,2,"i-95, exit 29, brunswick, GA",loves travel stop #405 | loves travel stops #405,3.321 | 3.389
+52605,5,1,4,2,"i-57, exit 335, monee, IL",pilot travel center #39 | pilot travel centers #39,3.399 | 3.439 | 3.459 | 3.559
+52616,2,1,2,2,"i-69 exit 234, daleville, IN",pilot travel center #28 | pilot travel centers #28,3.519 | 3.649
+52628,2,1,2,2,"i-10, exit 45, salome, AZ",one9 pride #1215 | pride travel center dba one9 #1215,3.359 | 3.379
+52629,4,1,3,2,"i-90, exit 106 & us-97, ellensburg, WA",loves travel stop #413 | loves travel stops #413,3.829 | 3.889 | 3.949
+52641,2,1,2,2,"i-95, exit 109, port wentworth, GA",pilot travel center #71 | pilot travel centers #71,3.37233333 | 3.419
+52680,2,1,2,2,"i-95, exit 329, saint johns, FL",pilot travel center #91 | pilot travel centers #91,3.424 | 3.499
+52683,2,1,2,2,"i-40/us-71/us-62, exit 72 and us-412, springdale, AR",pilot travel center #145 | pilot travel centers #145,3.459 | 3.463
+52691,2,1,2,2,"i-20/sr-402, exit 5 & sr-100, tallapoosa, GA",pilot travel center #312 | pilot travel centers #312,3.389 | 3.449
+52692,6,1,4,2,"i-70/i-55, exit 18 & sr-162, troy, IL",pilot travel center #249 | pilot travel centers #249,3.379 | 3.439 | 3.579 | 3.699
+60191,2,1,1,2,"i-10, exit 94, tonopah, AZ",pilot #1180 | pilot travel center #1180,3.899
+60255,2,1,2,1,"us-51/cr-1450 & us-136, heyworth, IL",hucks food & fuel #186,3.479 | 3.549
+60326,2,1,2,1,"i-69, exit 184, memphis, MI",sunrise convenience store #29,3.499 | 3.559
+60329,2,1,2,1,"i-75, exit 271, grayling, MI",charlies country corner,3.799 | 3.899
+60342,2,1,2,1,"us-31 & sr-37, traverse city, MI",true north #254,3.729 | 3.789
+60442,3,1,3,1,"sr-71 & sr-47, yorkville, IL",circle k #4706716,3.499 | 3.599 | 3.799
+60587,2,1,2,1,"sr-28, rock island, WA",bjs auto truck plaza,3.999 | 4.099
+60650,2,1,2,2,"i-8, exit 115, gila bend, AZ",one9 #1244 | shell dba one9 #1244,3.259 | 3.359
+60839,3,1,3,1,"i-74, exit 82, edwards, IL",freedom oil #18,3.399 | 3.499 | 3.899
+60846,3,1,3,1,"i-88, exit 10, hillsdale, IL",express lane #50,3.699 | 3.799 | 3.999
+60851,3,1,3,1,"i-355 & sr-64, lombard, IL",speedway #7382,3.249 | 3.299 | 3.349
+60857,6,1,4,1,"us-50/sr-250 & sr-130, olney, IL",red rooster terminal,3.189 | 3.249 | 3.349 | 3.399
+60865,2,1,2,1,"i-55, exit 286, cicero, IL",truckquest,3.599 | 3.649
+60890,2,1,2,1,"i-57 exit 135, farina, IL",jack flash,3.099 | 3.199
+61028,2,1,2,1,"us-10, exit 137, bay city, MI",marathon,3.199 | 3.259
+61032,2,1,2,1,"us-10/us-127, clare, MI",marathon,3.289 | 3.299
+61038,4,1,4,1,"i-475, exit 4, burton, MI",speedway #8753,3.089 | 3.259 | 3.289 | 3.399
+61057,4,1,4,1,"us-2 & us-41, rapid river, MI",circle k #2746537,3.319 | 3.399 | 3.449 | 3.499
+61063,2,1,2,1,"i-69 exit 25, tekonsha, MI",ps food mart,3.519 | 3.589
+61410,2,1,2,1,"st 15, rochester, NY",kwik fill #58,3.969 | 3.999
+61908,3,1,3,1,"hwy 3/95, cranbrook, BC",cranbrook husky,4.5076218 | 4.50861664 | 4.51093964
+61978,6,1,6,1,"hwy 247, etobicoke, ON",petro-canada,3.5617793 | 3.59147696 | 3.61667741 | 3.61827417 | 3.62494257 | 3.62547711
+61996,6,1,6,1,"hwy-402, exit 9 & cr-22, sarnia, ON",petro-canada,3.31041527 | 3.31114588 | 3.31187682 | 3.31798054 | 3.31846981 | 3.34071441
+61998,6,1,6,1,"hwy 417, gloucester, ON",petro-canada,3.72804545 | 3.72886824 | 3.75865199 | 3.7854 | 3.82028205 | 3.82084539
+62016,6,1,6,1,"hwy-400, exit 29 & hwy-407, exit 67, concord, ON",petro-canada,3.3668422 | 3.39643942 | 3.42178332 | 3.42329404 | 3.43010883 | 3.45750874
+62355,2,1,2,1,"i-39, exit 14, el paso, IL",minit mart #600630,3.599 | 3.679
+62550,2,1,2,1,"i-275, exit 11, new boston, MI",sunoco,3.399 | 3.439
+62559,3,1,3,1,"i-94, exit 266, smiths creek, MI",express food depot,3.629 | 3.659 | 3.719
+62560,2,1,2,1,"i-96, exit 67, ionia, MI",one9 #23,3.439 | 3.499
+62844,2,1,2,1,"i-81, exit 14, tully, NY",circle k #4707612,3.799 | 4.299
+62850,2,1,2,1,"i-87, exit 17, gansevoort, NY",gansevoort mini mart,3.759 | 3.779
+63336,2,1,2,1,"i-72 & i-55, exit 100-a, springfield, IL",road ranger #118,3.299 | 3.409
+63353,4,1,4,1,"i-74, exit 149, le roy, IL",loves travel stop #367,3.389 | 3.489 | 3.549 | 3.589
+63500,4,1,4,1,"i-75, exit 144b, bridgeport, MI",speedway #8723,3.249 | 3.259 | 3.379 | 3.469
+63509,2,1,2,2,"i-85, exit 166, carnesville, GA",pilot #4557 | pilot travel center #4557,3.17233333 | 3.239
+63523,2,1,1,2,"i-65, exit 334, decatur, AL",pilot travel center #441 | pilot travel centers #441,3.859
+63524,2,1,2,2,"i-75/sr-401, exit 101, cordele, GA",pilot travel center #416 | pilot travel centers #416,3.28566666 | 3.33233333
+63569,2,1,1,2,"i-80, exit 40 (us-59), avoca, IA",flying j dealer #893 | pilot travel centers #893,3.659
+63572,2,1,2,2,"i-40, exit 9 & sr-95, lake havasu city, AZ",pilot travel center #211 | pilot travel centers #211,3.849 | 3.999
+63577,2,1,1,2,"i-80, exit 122, minooka, IL",pilot travel center #236 | pilot travel centers #236,3.799
+63584,2,1,2,2,"i-20, exit 19, temple, GA",pilot travel center #417 | pilot travel centers #417,3.389 | 3.449
+63603,2,1,1,2,"us-59/us-69/s loop 287 & fm-841, lufkin, TX",loves travel stop #290 | loves travel stops #290,3.649
+63608,3,1,3,1,"us-20, winnebago, IL",road ranger #206,3.219 | 3.289 | 3.299
+63609,3,1,3,1,"us-20 & sr-2, rockford, IL",road ranger #203,3.219 | 3.289 | 3.299
+63614,2,1,2,2,"i-69, exit 234, daleville, IN",pilot travel center #446 | pilot travel centers #446,3.514 | 3.649
+63616,2,1,2,1,"us-23, exit 50, whitmore lake, MI",speedway #8876,3.499 | 3.749
+63623,2,1,2,2,"i-95/sr-9, exit 129 & sr-91, exit 152 & sr-70, fort pierce, FL",pilot travel center #90 | pilot travel centers #90,3.459 | 3.519
+63628,2,1,2,2,"i-65, exit 19 & us-43/sr-13, satsuma, AL",pilot travel center #75 | pilot travel centers #75,3.195 | 3.199
+63636,2,1,2,2,"i-19, exit 12 & sr-289, rio rico, AZ",pilot travel center #279 | pilot travel centers #279,3.614 | 3.659
+63639,2,1,1,2,"i-70, exit 23, brazil, IN",pilot travel center #444 | pilot travel centers #444,3.939
+63662,2,1,2,2,"i-75, exit 146, byron, GA",pilot travel center #267 | pilot travel centers #267,3.36566666 | 3.38566666
+63716,2,1,2,1,"i-39, exit 115, rockford, IL",express lane #34,3.549 | 3.749
+63727,4,1,4,1,"i-81, exit 3, binghamton, NY",loves travel stop #403,3.679 | 3.689 | 3.719 | 3.749
+63728,2,1,2,2,"i-80, exit 284, walcott, IA",pilot travel center #43 | pilot travel centers #43,3.859 | 3.88566666
+63745,2,1,1,2,"i-64, exit 25, haubstadt, IN",pilot travel center #447 | pilot travel centers #447,3.959
+63753,2,1,2,2,"i-75, exit 318, calhoun, GA",pilot #4558 | pilot travel center #4558,3.28566666 | 3.30566666
+63756,2,1,1,2,"i-20, exit 200, augusta, GA",pilot travel center #144 | pilot travel centers #144,3.859
+63762,3,1,3,1,"i-57, exit 322, manteno, IL",minit mart #600643,3.249 | 3.299 | 3.399
+63763,4,1,4,1,"i-80, exit 77 & sr-351, la salle, IL",flying j travel plaza #644,3.299 | 3.399 | 3.459 | 3.599
+63766,4,1,4,1,"us-23, exit 5 & us-223, ottawa lake, MI",pilot travel centers #26,3.579 | 3.599 | 3.649 | 3.659
+63771,2,1,1,2,"i-35, exit 144, williams, IA",flying j fuel stop #572 | flying j travel plaza #572,3.699
+63775,2,1,1,2,"i-90/39, exit 1 & us-51 & sr-75, south beloit, IL",flying j #646 | flying j travel plaza #646,3.799
+63789,2,1,2,2,"i-65, exit 240, hebron, IN",pilot travel center #448 | pilot travel centers #448,3.354 | 3.599
+63792,2,1,2,2,"i-75, exit 358, ocala, FL",pilot travel center #424 | pilot travel centers #424,3.359 | 3.41233333
+63800,2,1,1,2,"i-95, exit 40, milford, CT",pilot travel center #255 | pilot travel centers #255,4.299
+63850,2,1,2,2,"i-40, exit 185, bellemont, AZ",pilot travel center #180 | pilot travel centers #180,3.609 | 3.639
+63856,2,1,2,2,"i-17, exit 262 & sr-69, mayer, AZ",pilot #1175 | pilot travel center #1175,3.6915 | 3.699
+63912,2,1,2,2,"i-95, exit 1, kingsland, GA",pilot #4562 | pilot travel center #4562,3.559 | 3.57233333
+63925,2,1,2,2,"i-75, exit 11, valdosta, GA",pilot #4561 | pilot travel center #4561,3.28566666 | 3.359
+63955,3,1,3,1,"i-72, exit 82 & cr-10, new berlin, IL",road ranger #266,3.439 | 3.479 | 3.539
+63959,2,1,2,1,"sr-59 & sr-56, warrenville, IL",speedway #1429,3.499 | 3.599
+63964,2,1,2,2,"i-35 & fisher rd, exit 144, von ormy, TX",loves travel stop #242 | loves travel stops #242,3.167 | 3.249
+64003,2,1,2,2,"sr-9001 & wky pkwy service area, beaver dam, KY",hucks food & fuel #305 | hucks food & fuel #305 dba pilot dealer #1288,3.599 | 3.629
+64085,3,1,3,1,"i-94, exit 200, romulus, MI",madco truck plaza,3.399 | 3.499 | 3.539
+64087,2,1,2,1,"i-696, exit 22, warren, MI",sahara petro,3.699 | 3.799
+64120,3,1,3,1,"us-2, wakefield, MI",holiday stationstore #2746185,3.139 | 3.219 | 3.479
+64336,2,1,2,2,"i-90/i-94 exit 48, tomah, WI",loves travel stop #345 | loves travel stops #345,3.289 | 3.309
+64399,2,1,1,2,"us-287 & sr-256, memphis, TX",loves travel stop #247 | loves travel stops #247,3.789
+64442,2,1,2,1,"i-5, exit 262, ferndale, WA",pilot truck stop #583,4.559 | 4.599
+64487,5,1,3,2,"i-57 & i-70, exit 162, effingham, IL",pilot travel center #165 | pilot travel centers #165,3.299 | 3.349 | 3.499
+64491,3,1,3,1,"i-80/i-294 & sr-1, south holland, IL",quick fuel #1803,3.829 | 3.849 | 3.889
+64494,2,1,2,1,"i-75 exit 42 at mile 42, lincoln park, MI",quick fuel #1704,3.619 | 3.669
+64496,3,1,3,1,"i-94, exit 199-a, romulus, MI",quick fuel #1703,3.519 | 3.549 | 3.569
+64498,3,1,3,1,"sr-53, warren, MI",quick fuel #1705,3.749 | 3.789 | 3.849
+64524,6,1,6,1,"st 401, exit 579, napanee, ON",flying j travel plaza #790,4.61898985 | 4.62000927 | 4.62102914 | 4.62238967 | 4.6295456 | 4.63022827
+64530,2,1,1,2,"i-20, exit 114, madison, GA",pilot travel center #420 | pilot travel centers #420,3.859
+64532,2,1,2,2,"i-75, exit 201, jackson, GA",pilot #4560 | pilot travel center #4560,3.37566666 | 3.39566666
+64538,2,1,2,2,"i-94, exit 22 & us-20, chesterton, IN",pilot travel center #445 | pilot travel centers #445,3.799 | 3.829
+64595,2,1,1,2,"i-10, exit 192, midway, FL",pilot travel center #425 | pilot travel centers #425,3.799
+64664,3,1,3,1,"i-74, exit 102, morton, IL",circle k #4701424,3.599 | 3.659 | 3.699
+64679,2,1,2,2,"i-30 exit 121, benton, AR",pilot travel center #118 | pilot travel centers #118,3.199 | 3.259
+64681,2,1,2,2,"i-10, exit 208, eloy, AZ",pilot travel center #458 | pilot travel centers #458,3.439 | 3.479
+64687,2,1,2,2,"i-75, exit 326, dalton, GA",pilot travel center #421 | pilot travel centers #421,3.28566666 | 3.30566666
+64689,6,1,6,1,"hwy 401, london, ON",flying j travel plaza #789,3.9516535 | 3.95368953 | 3.96039416 | 4.45193778 | 4.45390331 | 4.46211176
+64702,6,1,6,1,"hwy 9 & hwy 36, hanna, AB",flying j travel plaza #846,4.953094 | 4.95418716 | 4.95528079 | 4.95673973 | 4.96441327 | 4.96514532
+64775,2,1,2,1,"us-13, new castle, DE",shore stop #287,3.289 | 3.309
+64876,2,1,1,2,"i-29, exit 10, percival, IA",pilot #238 | pilot travel center #238,3.799
+64894,3,1,3,1,"i-55, exit 160b & sr-9, bloomington, IL",circle k #4701251,3.399 | 3.499 | 3.599
+65084,3,1,3,1,"us-131 & sr-115, cadillac, MI",beacon & bridge #19,3.239 | 3.259 | 3.279
+65092,4,1,4,1,"i-94 & us-12, exit 210, dearborn, MI",bp,3.199 | 3.579 | 3.759 | 4.099
+65094,2,1,2,1,"i-75 & sr-32, exit 282, gaylord, MI",marathon,3.799 | 3.829
+65113,2,1,2,1,"us-131, exit 153 & us-10, reed city, MI",northwind travel center,3.499 | 3.599
+65127,2,1,2,1,"i-196, exit 72, wyoming, MI",pitstop mobil mart,3.549 | 3.799
+65381,2,1,2,1,"i-90, exit 58 & us-20, irving, NY",native pride,2.899 | 2.999
+65463,6,1,6,1,"hwy 403, exit 41, brantford, ON",flying j cardlock #825,4.59114784 | 4.59216111 | 4.59317483 | 4.59452716 | 4.60163996 | 4.60231851
+65469,3,1,3,1,"burlington & parkdale/windemer, hamilton, ON",petro-canada,3.59147696 | 3.65284821 | 3.65338686
+65476,6,1,6,1,"hwy 401, exit 186, london, ON",petro-canada,3.31285191 | 3.33899404 | 3.36758543 | 3.40169746 | 3.40219907 | 3.56099338
+65484,6,1,6,1,"hwy 1/hwy 401, pickering, ON",flying j #865,4.45193778 | 4.45292033 | 4.45390331 | 4.45521463 | 4.46211176 | 4.46276974
+65490,2,1,1,2,"i-85, exit 41 & us-29, newnan, GA",pilot travel center #422 | pilot travel centers #422,3.699
+65496,6,1,6,1,"hwy 402 exit 25, wyoming, ON",flying j #463,4.45193778 | 4.45292033 | 4.45390331 | 4.45521463 | 4.46211176 | 4.46276974
+65847,4,1,4,1,"i-57, exit 240, champaign, IL",road ranger #132,3.409 | 3.449 | 3.509 | 3.549
+65849,4,1,4,1,"i-94, exit 110 & us-27, marshall, MI",ps food mart #1034,3.429 | 3.459 | 3.499 | 3.549
+65860,2,1,2,2,"e i-30 & fm 549, exit 70, rockwall, TX",loves travel stop #283 | loves travel stops #283,3.049 | 3.109
+65880,5,1,3,2,"i-55, exit 52 & sr-16, litchfield, IL",mr fuel dba one9 #1245 | one9 mr fuel #1245,3.199 | 3.239 | 3.299
+65897,2,1,2,1,"61st ave se & 52nd st se, calgary, AB",petro-canada,3.84818769 | 3.84875514
+65901,6,1,6,1,"tch-16, exit 383, edmonton, AB",petro-canada,3.78372948 | 3.78456456 | 3.7865145 | 3.92467152 | 3.93248441 | 3.98771589
+65921,4,1,4,1,"tch-2, exit 450 & hwy 126, moncton, NB",petro-canada,3.92467152 | 3.93190461 | 3.93248441 | 4.48307714
+65939,6,1,6,1,"tch-1, exit 366, kamloops, BC",petro-canada,4.34376461 | 4.36937586 | 4.45193778 | 4.50961192 | 4.51792304 | 4.51858925
+66022,2,1,2,2,"i-10, exit 133, avondale, AZ",pilot travel center #459 | pilot travel centers #459,3.587 | 3.599
+66024,2,1,2,2,"i-81/us-11, exit 84 & sr-619, max meadows, VA",loves travel stop #239 | loves travel stops #239,3.545 | 3.589
+66026,3,1,3,1,"i-70 & i-57, exit 160, effingham, IL",flying j travel plaza #643,3.299 | 3.349 | 3.499
+66034,2,1,2,1,"i-72, exit 144 s, decatur, IL",fas mart #5134,3.459 | 3.499
+66038,2,1,2,2,"i-15, exit 113, idaho falls, ID",flying j #1043 | flying j travel plaza #1043,3.699 | 3.799
+66043,2,1,2,2,"us-67 & us-287, midlothian, TX",loves travel stop #216 | loves travel stops #216,3.199 | 3.231
+66119,5,1,5,1,"i-270 & sr-11, exit 6, granite city, IL",flying j travel plaza #645,3.559 | 3.579 | 3.599 | 3.659 | 3.699
+66123,3,1,3,1,"i-80, exit 56, princeton, IL",road ranger #225,3.289 | 3.389 | 3.449
+66125,3,1,3,1,"i-55, exit 109, williamsville, IL",loves travel stop #249,3.389 | 3.399 | 3.489
+66133,2,1,2,2,"i-4, exit 44, polk city, FL",loves travel stop #228 | loves travel stops #228,3.389 | 3.461
+66139,2,1,1,2,"i-81, exit 291 & sr-651, toms brook, VA",loves travel stop #305 | loves travel stops #305,3.649
+66167,3,1,3,1,"hwy-2 & hwy-19/hwy-625, nisku, AB",petro-canada,3.72969139 | 3.73656513 | 3.73711612
+66190,6,1,6,1,"hwy 1 exit 44, coquitlam, BC",petro-canada,4.53546381 | 4.53880215 | 4.56431296 | 4.59317483 | 4.6295456 | 4.63022827
+66193,6,1,6,1,"st 97, fort nelson, BC",petro-canada,4.73383969 | 4.81388394 | 4.81494637 | 4.84386358 | 4.85279071 | 4.8535063
+66203,6,1,6,1,"tch-16 & hwy-97, prince george, BC",petro-canada,4.28677748 | 4.42735213 | 4.5076218 | 4.50861664 | 4.546499 | 4.57373432
+66217,4,1,4,1,"i-16, hinton, AB",petro-canada,3.78372948 | 3.7854 | 3.79237641 | 3.79293563
+66219,5,1,5,1,"hwy-3, lethbridge, AB",petro-canada,3.92380534 | 4.00646558 | 4.06394305 | 4.09994293 | 4.12724408
+66225,4,1,4,1,"i-39, exit 72, mendota, IL",road ranger #140,3.269 | 3.299 | 3.339 | 3.439
+66227,4,1,4,2,"i-57, exit 95, mount vernon, IL",pilot travel center #482 | pilot travel centers #482,3.359 | 3.399 | 3.459 | 3.599
+66257,2,1,2,2,"i-80/us-30, exit 173, wamsutter, WY",loves travel stop #310 | loves travel stops #310,3.723 | 3.759
+66279,6,1,6,1,"st 11a & taylor drive, red deer, AB",petro-canada,3.59147696 | 3.7575457 | 3.76502588 | 3.79237641 | 3.84026087 | 3.92293954
+66295,2,1,2,2,"i-94/i-41,  exit 322 & sr-100, oak creek, WI",loves travel stop #432 | loves travel stops #432,3.867 | 3.879
+66314,4,1,4,1,"us-23, exit 17, dundee, MI",ps food mart #1042,3.429 | 3.459 | 3.499 | 3.599
+66322,3,1,3,1,"i-57, exit 83 & cr-42, ina, IL",loves travel stop #318,3.389 | 3.489 | 3.589
+66339,2,1,1,2,"us-27, miami, FL",pilot dealer #873 | pilot travel centers #873,3.699
+66346,2,1,1,2,"i-74, exit 39 & sr-32, crawfordsville, IN",pilot travel center #247 | pilot travel centers #247,3.899
+66357,4,1,4,1,"i-80 & e 8th rd, exit 81, utica, IL",loves travel stop #351,3.289 | 3.389 | 3.449 | 3.589
+66391,6,1,6,1,"hwy 43 & w mountain rd, whitecourt, AB",flying j cardlock #824,4.84172595 | 4.84279453 | 4.84386358 | 4.84528971 | 4.85279071 | 4.8535063
+66393,3,1,3,1,"i-74, exit 206, oakwood, IL",village pantry #5210,3.179 | 3.199 | 3.299
+66405,4,1,4,1,"i-75, exit 151, saginaw, MI",flying j fuel stop #668,3.289 | 3.399 | 3.489 | 3.599
+66406,2,1,2,2,"i-95, exit 4 & sr-629, skippers, VA",loves travel stop #317 | loves travel stops #317,3.789 | 3.801
+66418,6,1,6,1,"hwy 16, edson, AB",flying j cardlock #818,4.7303579 | 4.7314019 | 4.73244636 | 4.73383969 | 4.74116815 | 4.74186729
+66439,2,1,2,1,"i-55, farmersville, IL",jack flash,3.199 | 3.259
+66487,2,1,2,1,"i-55, exit 282, la grange, IL",compass,3.549 | 3.749
+66488,2,1,2,1,"i-74, farmer city, IL",hucks food & fuel #54,3.269 | 3.339
+66512,2,1,2,1,"i-75, exit 21, newport, MI",marathon #1554,3.299 | 3.399
+66513,2,1,2,1,"i-75, exit 212, west branch, MI",sunrise store,3.199 | 3.399
+66525,2,1,2,1,"i-76, exit 6, luna pier, MI",bp,3.399 | 3.499
+66565,2,1,2,1,"i-86, exit 12, jamestown, NY",kwik fill #395,4.469 | 4.499
+66614,2,1,2,1,"i-94, exit 212a, detroit, MI",marathon,3.699 | 3.899
+66799,2,1,2,2,"i-75/sr-93, exit 451 & us-129, jasper, FL",one9 #1403 | shell dba one9 #1403,3.244 | 3.259
+66810,3,1,3,1,"sr-83, bensenville, IL",quick fuel #3145,3.449 | 3.509 | 3.539
+66819,2,1,2,1,"i-88, exit 54, dixon, IL",road ranger #265,3.479 | 3.499
+66827,6,1,6,1,"qew, exit 5, fort erie, ON",flying j #860,5.1758301 | 5.17697241 | 5.17811523 | 5.17963978 | 5.18765839 | 5.18842336
+66829,6,1,6,1,"hwy 401, exit 611, kingston, ON",kingston cardlock,3.39394131 | 3.39469036 | 3.39543974 | 3.40169746 | 3.40219907 | 3.45216443
+66831,4,1,4,1,"hwy 17/ 69, sudbury, ON",petro-canada,3.47746734 | 3.47900265 | 3.48541438 | 3.48592833
+66834,3,1,3,1,"i-39/us-51, exit 27 & sr-2/cr-2200, minonk, IL",road ranger #186,3.339 | 3.439 | 3.449
+66836,6,1,6,1,"hwy 16, sherwood park, AB",flying j travel plaza #786,4.39625375 | 4.39722401 | 4.3981947 | 4.39948962 | 4.40630048 | 4.40695023
+66859,6,1,6,1,"hwy-11/hwy-12, saskatoon, SK",flying j travel plaza #791,4.51093964 | 4.7303579 | 4.7314019 | 4.73244636 | 4.74116815 | 4.74186729
+66892,4,1,4,1,"i-94, exit 112, marshall, MI",loves travel stop #336,3.489 | 3.569 | 3.589 | 3.649
+66912,2,1,2,2,"i-15, exit 62 & sr-130, cedar city, UT",loves travel stop #335 | loves travel stops #335,3.649 | 3.677
+66918,2,1,2,1,"i-39, exit 35 & sr-17, wenona, IL",minit mart #647,3.499 | 3.549
+66922,2,1,1,2,"i-20, exit 115 & fm-1882, odessa, TX",loves travel stop #339 | loves travel stops #339,3.549
+66927,2,1,2,2,"i-64 exit 113 se quad, mount sterling, KY",pilot travel center #41 | pilot travel centers #41,3.759 | 3.769
+66929,4,1,4,1,"i-255,  exit 17, east saint louis, IL",flying j travel plaza #642,3.389 | 3.499 | 3.599 | 3.699
+66932,2,1,2,1,"us-34 & sr-164, monmouth, IL",circle k #4701444,3.399 | 3.449
+66944,2,1,2,2,"i-95, exit 273 & us-1, ormond beach, FL",loves travel stop #316 | loves travel stops #316,3.477 | 3.489
+66946,6,1,6,1,"tch-1 & hwy-334, headingley, MB",flying j travel plaza #788,4.61898985 | 4.62000927 | 4.62102914 | 4.62238967 | 4.6295456 | 4.63022827
+66947,6,1,6,1,"hwy 101,  hwy 90, winnipeg, MB",flying j travel plaza #804,4.61898985 | 4.62000927 | 4.62102914 | 4.62238967 | 4.6295456 | 4.63022827
+66958,6,1,6,1,"hwy 2, airdrie, AB",flying j fuel stop #813,4.39722401 | 4.40695023 | 4.59114784 | 4.59317483 | 4.59452716 | 4.60163996
+66962,2,1,1,2,"i-74, exit 109, shelbyville, IN",pilot travel center #242 | pilot travel centers #242,3.999
+66967,6,1,6,1,"hwy-401, exit 56 & hwy-42, tilbury, ON",flying j #461,4.45193778 | 4.45292033 | 4.45390331 | 4.45521463 | 4.46211176 | 4.46276974
+66972,2,1,2,1,"i-90, exit 272, spokane, WA",petro stopping center #339,3.959 | 3.999
+66973,6,1,6,1,"hwy 59 & warman rd, winnipeg, MB",flying j travel plaza #835,4.61898985 | 4.62000927 | 4.62102914 | 4.62238967 | 4.6295456 | 4.63022827
+66976,6,1,6,1,"hwy 1, lickman exit, chilliwack, BC",flying j fuel stop #799,4.7303579 | 4.7314019 | 4.73244636 | 4.73383969 | 4.74116815 | 4.74186729
+66977,6,1,6,1,"hwy 1, abbotsford, BC",flying j travel plaza #827,4.7303579 | 4.7314019 | 4.73244636 | 4.73383969 | 4.74116815 | 4.74186729
+66978,6,1,6,1,"hwy 27 & albion rd, etobicoke, ON",flying j fuel stop #805,4.45193778 | 4.45292033 | 4.45390331 | 4.45521463 | 4.46211176 | 4.46276974
+66979,6,1,6,1,"hwy 40 s, grande prairie, AB",flying j cardlock #820,5.00877802 | 5.00988347 | 5.0109894 | 5.01246474 | 5.02022455 | 5.02096483
+66981,6,1,6,1,"alasky hwyn & 17th st, dawson creek, BC",flying j cardlock #830,5.1758301 | 5.17697241 | 5.17811523 | 5.17963978 | 5.18765839 | 5.18842336
+66983,6,1,6,1,"hwy 97 south, prince george, BC",flying j fuel stop #801,4.953094 | 4.95418716 | 4.95528079 | 4.95673973 | 4.96441327 | 4.96514532
+66984,6,1,6,1,"hwy 401, mississauga, ON",flying j travel plaza #807,4.45193778 | 4.45292033 | 4.45390331 | 4.45521463 | 4.46211176 | 4.46276974
+66986,6,1,6,1,"hwy 1, new westminster, BC",flying j cardlock #832,5.1758301 | 5.17697241 | 5.17811523 | 5.17963978 | 5.18765839 | 5.18842336
+66988,6,1,6,1,"hwy-3 & hwy-4, lethbridge, AB",flying j cardlock #821,4.61898985 | 4.62000927 | 4.62102914 | 4.62238967 | 4.6295456 | 4.63022827
+66991,6,1,6,1,"hwy 1, calgary, AB",flying j travel plaza #793,4.39722401 | 4.59114784 | 4.59317483 | 4.59452716 | 4.60163996 | 4.60231851
+66992,6,1,6,1,"hwy 1, calgary, AB",flying j cardlock #814,4.59114784 | 4.59216111 | 4.59317483 | 4.59452716 | 4.60163996 | 4.60231851
+66993,2,1,2,2,"us-30 & us-31, plymouth, IN",pilot travel center #198 | pilot travel centers #198,3.859 | 3.869
+67007,6,1,6,1,"hwy 2, nisku, AB",flying j travel plaza #795,4.39625375 | 4.39722401 | 4.3981947 | 4.39948962 | 4.40630048 | 4.40695023
+67008,6,1,5,1,"i-55, exit 18, troy, IL",ta st louis east travel center,3.379 | 3.439 | 3.489 | 3.619 | 3.629
+67009,2,1,1,2,"i-35, exit 194, clear lake, IA",pilot travel center #407 | pilot travel centers #407,3.659
+67011,6,1,6,1,"hwy 16, yorkton, SK",flying j cardlock #844,4.89740997 | 4.89849084 | 4.89957219 | 4.90101472 | 4.90860199 | 4.90932581
+67014,6,1,6,1,"hwy 1 east, portage la prairie, MB",flying j fuel stop #803,4.61898985 | 4.62000927 | 4.62102914 | 4.62238967 | 4.6295456 | 4.63022827
+67016,6,1,6,1,"hwy 11, regina, SK",flying j cardlock #842,4.7303579 | 4.7314019 | 4.73244636 | 4.73383969 | 4.74116815 | 4.74186729
+67018,6,1,6,1,"hwy 16, lloydminster, AB",flying j cardlock #822,4.56330583 | 4.56431296 | 4.56532053 | 4.56666465 | 4.57373432 | 4.57440876
+67019,6,1,6,1,"hwy 3, creston, BC",flying j cardlock #829,5.14798808 | 5.14912426 | 5.15026093 | 5.15177727 | 5.15975275 | 5.1605136
+67020,6,1,6,1,"hwy 95a, cranbrook, BC",flying j cardlock #828,5.00877802 | 5.00988347 | 5.0109894 | 5.01246474 | 5.02022455 | 5.02096483
+67024,6,1,6,1,"hwy-1, moose jaw, SK",flying j fuel stop #811,4.61898985 | 4.62000927 | 4.62102914 | 4.62238967 | 4.6295456 | 4.63022827
+67027,6,1,6,1,"hwy 11, kapuskasing, ON",flying j fuel stop #806,5.28719815 | 5.28836504 | 5.28953245 | 5.2910898 | 5.29928094 | 5.30006238
+67031,6,1,6,1,"hwy 91, delta, BC",flying j cardlock #798,5.1758301 | 5.17697241 | 5.17811523 | 5.17963978 | 5.18765839 | 5.18842336
+67038,2,1,1,2,"us-82/sr-520 & sr-300, albany, GA",pilot travel center #260 | pilot travel centers #260,3.799
+67044,2,1,1,2,"i-10, exit 45, salome, AZ",pilot #1212 | pilot travel center #1212,3.959
+67049,6,1,6,1,"hwy 2, exit 240, calgary, AB",flying j travel plaza #785,4.59114784 | 4.59216111 | 4.59317483 | 4.59452716 | 4.60163996 | 4.60231851
+67054,2,1,2,2,"i-80, exit 118, salt lake city, UT",loves travel stop #436 | loves travel stops #436,3.649 | 3.777
+67058,4,1,4,2,"i-72, exit 144, decatur, IL",pilot travel center #368 | pilot travel centers #368,3.459 | 3.499 | 3.559 | 3.599
+67069,2,1,2,2,"i-70, exit 359 & us-24, limon, CO",flying j fuel stop #621 | flying j travel plaza #621,3.874 | 3.899
+67071,2,1,2,1,"i-270, exit 3 & sr-3, hartford, IL",fas mart #5154,3.279 | 3.299
+67114,2,1,2,1,"i-57, exit 306 & us-45/us-52, kankakee, IL",speedway #1415,3.339 | 3.379
+67129,2,1,2,2,"i-70, exit 54, colby, KS",pilot travel center #920 | pilot travel centers #920,3.634 | 3.649
+67130,6,1,5,2,"i-55, exit 248 & us-6, channahon, IL",pilot travel center #473 | pilot travel centers #473,3.359 | 3.399 | 3.459 | 3.499 | 3.599
+67155,3,1,2,2,"i-70, exit 61, vandalia, IL",pilot #1219 | pilot travel center #1219,3.699 | 3.759
+67160,2,1,2,2,"i-77, exit 132, ripley, WV",loves travel stop #378 | loves travel stops #378,3.589 | 3.621
+67162,2,1,2,2,"i-80 , exit 201, brooklyn, IA",pilot travel center #495 | pilot travel centers #495,3.699 | 3.78566666
+67168,2,1,2,2,"i-70, exit 145, ellis, KS",loves travel stop #455 | loves travel stops #455,3.623 | 3.689
+67262,2,1,2,2,"i-20, exit 165, lincoln, AL",pilot travel center #497 | pilot travel centers #497,3.109 | 3.199
+67327,6,1,6,1,"qew 2, exit 401, red deer, AB",flying j #796,4.51093964 | 4.51858925 | 4.7303579 | 4.7314019 | 4.73244636 | 4.74116815
+67328,6,1,6,1,"tch 1 & hwy-542, brooks, AB",flying j #792,4.7303579 | 4.7314019 | 4.73244636 | 4.73383969 | 4.74116815 | 4.74186729
+67336,2,1,2,2,"i-37, exit 72 & us-281, three rivers, TX",loves travel stop #342 | loves travel stops #342,3.089 | 3.169
+67389,6,1,6,1,"h-20, exit 145, saint-liboire, QC",couche-tard,4.7303579 | 4.7314019 | 4.73244636 | 4.73383969 | 4.74116815 | 4.74186729
+67397,2,1,2,1,"i-80 exit 93 route 71, ottawa, IL",express lane #51,3.599 | 3.899
+67432,2,1,2,2,"us-27 & us-17, haines city, FL",pilot travel center #471 | pilot travel centers #471,3.559 | 3.569
+67438,2,1,2,2,"i-75, exit 358 & sr-326, ocala, FL",loves travel stop #363 | loves travel stops #363,3.329 | 3.353
+67439,2,1,2,2,"us-287/sr-114, rhome, TX",loves travel stop #380 | loves travel stops #380,3.089 | 3.161
+67453,6,1,6,1,"hwy 63 n, fort mcmurray, AB",petro-canada,3.81157149 | 3.8132543 | 3.90399897 | 3.90457465 | 3.95368953 | 3.97950166
+67455,4,1,4,1,"hwy 16 e, lloydminster, AB",petro-canada,3.95078155 | 3.95252583 | 3.95981025 | 3.96039416
+67459,6,1,6,1,"hwy 43, valleyview, AB",petro-canada,3.67317193 | 3.67506448 | 3.95078155 | 3.95252583 | 3.95981025 | 3.96039416
+67460,4,1,4,1,"hwy 1, abbotsford, BC",petro-canada,4.09933844 | 4.22920168 | 4.23106887 | 4.23949171
+67463,6,1,6,1,"hwy 1, exit 109 n, chilliwack, BC",petro-canada,4.00941454 | 4.25704369 | 4.25798323 | 4.31463179 | 4.32322097 | 4.3504892
+67469,6,1,6,1,"hwy 1 n, brandon, MB",petro-canada,3.56361446 | 3.64532377 | 3.70020344 | 3.72969139 | 3.73656513 | 3.73711612
+67476,6,1,6,1,"hwy 401, exit 275 n, kitchener, ON",petro-canada,3.33899404 | 3.34071441 | 3.39394131 | 3.39543974 | 3.40169746 | 3.43010883
+67477,6,1,6,1,"hwy 7 n, brampton, ON",petro-canada,3.39643942 | 3.44962533 | 3.48541438 | 3.64532377 | 3.67398278 | 3.70920637
+67478,6,1,6,1,"hwy 601 n, dryden, ON",petro-canada,3.97950166 | 3.98155204 | 4.0621496 | 4.06394305 | 4.07143281 | 4.07203318
+67484,6,1,6,1,"hwy 1 & hwy 207, dugald, MB",petro-canada,3.56099338 | 3.5617793 | 3.56361446 | 3.72969139 | 3.73656513 | 3.73711612
+67500,6,1,6,1,"hwy 63, fort mcmurray, AB",petro-canada,3.90457465 | 3.98155204 | 4.0621496 | 4.06304613 | 4.06394305 | 4.18305536
+67503,4,1,4,1,"hwy-43, grande prairie, AB",petro-canada,3.67317193 | 3.67506448 | 3.87609333 | 3.93248441
+67506,6,1,6,1,"hwy 2, exit 268, calgary, AB",petro-canada,3.86725552 | 3.86810903 | 3.87010202 | 4.00823444 | 4.01621367 | 4.07143281
+67508,6,1,6,1,"hwy-15, fort saskatchewan, AB",petro-canada,3.56361446 | 3.72804545 | 3.86810903 | 3.92467152 | 3.93248441 | 3.95981025
+67540,6,1,6,1,"hwy-97, smith ave exit, quesnel, BC",petro-canada,4.45292033 | 4.45521463 | 4.59114784 | 4.59317483 | 4.60163996 | 4.60231851
+67543,6,1,6,1,"hwy 97, fort st john, BC",petro-canada,4.22920168 | 4.23013507 | 4.23231459 | 4.35113072 | 4.43420612 | 4.64888344
+67550,6,1,6,1,"qew exit 88/89, hamilton, ON",petro-canada,3.58883539 | 3.61747561 | 3.61933947 | 3.64612848 | 3.65284821 | 3.65338686
+67556,6,1,6,1,"hwy 401, exit 611, kingston, ON",petro-canada,3.48002694 | 3.75588747 | 3.7567164 | 3.7575457 | 3.76502588 | 3.82028205
+67560,6,1,6,1,"hwy-401, exit 320 & hwy-8, milton, ON",petro-canada,3.39394131 | 3.39469036 | 3.39643942 | 3.45114834 | 3.45750874 | 3.45801858
+67566,6,1,6,1,"hwyy 407, exit 48, mississauga, ON",circle k,3.22688923 | 3.22760141 | 3.22831391 | 3.23474054 | 3.2571269 | 3.31798054
+67568,5,1,5,1,"hwy 403, exit 109, burlington, ON",petro-canada,3.31041527 | 3.31114588 | 3.31187682 | 3.31285191 | 3.31846981
+67570,6,1,6,1,"hwy-401, exit 328 & hwy-3, hornby, ON",petro-canada,3.33899404 | 3.34071441 | 3.39543974 | 3.4296031 | 3.43010883 | 3.58883539
+67571,6,1,6,1,"hwy 401, exit 14, windsor, ON",petro-canada,3.31114588 | 3.36609929 | 3.37379182 | 3.40219907 | 3.45216443 | 3.53471126
+67603,6,1,6,1,"hwy 401, exit 268, ayr, ON",flying j #862,4.45193778 | 4.45292033 | 4.45390331 | 4.45521463 | 4.46211176 | 4.46276974
+67625,2,1,2,2,"i-10, exit 130 & us-231, cottondale, FL",loves travel stop #453 | loves travel stops #453,3.553 | 3.589
+67627,2,1,2,2,"i-75, exit 329, wildwood, FL",pilot #4556 | pilot travel center #4556,3.22566666 | 3.319
+67636,2,1,2,2,"i-35, exit 183, ottawa, KS",loves travel stop #258 | loves travel stops #258,3.239 | 3.263
+67669,2,1,2,2,"sr-86, thermal, CA",chevron dba one9 #1271 | one9 #1271,4.259 | 4.299
+67769,6,1,6,1,"hwy 1, whitehorse, YT",petro-canada,3.92582703 | 4.00646558 | 4.00734981 | 4.00823444 | 4.01562153 | 4.01621367
+67793,2,1,2,2,"i-35, exit 34, osceola, IA",pilot travel center #131 | pilot travel centers #131,3.439 | 3.459
+67794,3,1,3,1,"i-55, exit 90, springfield, IL",road ranger #181,3.299 | 3.399 | 3.409
+67795,4,1,4,1,"i-80, exit 93, ottawa, IL",road ranger #263,3.219 | 3.239 | 3.339 | 3.399
+67865,2,1,1,2,"i-95, exit 12b, intersection of sr-826 & 817, opa locka, FL",pilot travel center #897 | pilot travel centers #897,3.699
+68031,2,1,2,1,"us-30, montgomery, IL",orchard stop bp,3.549 | 3.649
+68079,2,1,2,1,"us-12/cr-103, white pigeon, MI",north fork truck stop,3.559 | 3.599
+68154,5,1,5,1,"i-57, exit 308, kankakee, IL",loves travel stop #395,3.379 | 3.429 | 3.449 | 3.489 | 3.549
+68257,5,1,5,1,"i-55, exit 220, dwight, IL",loves travel stop #292,3.349 | 3.389 | 3.449 | 3.489 | 3.589
+68266,3,1,3,1,"i-57, exit 283 & us-24, gilman, IL",freds fuel and food #2,3.049 | 3.189 | 3.269
+68283,6,1,6,1,"hwy-401, exit 814 & hwy-15, lancaster, ON",flying j# 852,4.7303579 | 4.7314019 | 4.73244636 | 4.73383969 | 4.74116815 | 4.74186729
+68330,4,1,4,1,"i-90, exit 149 & sr-281, george, WA",shrees truck stop,3.569 | 3.709 | 3.739 | 3.759
+68458,2,1,2,1,"i-96, exit 16, coopersville, MI",speedway #6278,3.499 | 3.599
+68482,6,1,6,1,"hwy 91, delta, BC",petro-canada,4.3415277 | 4.53546381 | 4.59452716 | 4.62102914 | 4.63022827 | 4.65745123
+68494,2,1,1,2,"i-85, exit 15 & us-1, south hill, VA",loves travel stop #469 | loves travel stops #469,3.949
+68581,2,1,2,1,"i-82, exit 58/us-12 & sr-223, granger, WA",chevron #308195,4.329 | 4.499
+68623,2,1,1,2,"i-469, exit 19 & us-30, new haven, IN",flying j #304 | flying j travel plaza #304,3.859
+68634,6,1,6,1,"hwy-111, exit 3, dartmouth, NS",petro-canada,3.87010202 | 3.89509753 | 3.89595718 | 3.92467152 | 3.93190461 | 3.93248441
+68639,4,1,4,1,"qew-2, calgary, AB",petro-canada,3.72804545 | 3.72969139 | 3.84875514 | 4.07143281
+68641,6,1,6,1,"hwy-37, kitwanga, BC",petro-canada,4.48076848 | 4.48307714 | 4.56330583 | 4.60163996 | 4.62102914 | 4.63022827
+68701,4,1,4,1,"us-45 & cr-74, frankfort, IL",speedway #1421,3.299 | 3.359 | 3.369 | 3.399
+68733,4,1,4,1,"tch/hwy 11, cochrane, ON",petro-canada,3.70020344 | 3.70183709 | 3.70865949 | 3.70920637
+68798,2,1,1,2,"sr-189, nogales, AZ",pilot #1179 | pilot dealer #1179,4.249
+68815,2,1,2,2,"i-35, exit 127 & fm-471, natalia, TX",loves travel stop #471 | loves travel stops #471,3.203 | 3.289
+68821,2,1,2,1,"cr-139, lancaster, NY",joe's kwik mart #473,3.659 | 3.799
+68841,2,1,1,2,"i-95, exit 1, saint marys, GA",pilot travel center #575 | pilot travel centers #575,3.599
+68855,6,1,6,1,"tch 1, exit 168, hope, BC",flying j #861,5.12014607 | 5.1212761 | 5.12240662 | 5.12391477 | 5.13184711 | 5.13260385
+68888,2,1,2,1,"us-80, exit 33 & us-6/sr-78, annawan, IL",express lane,3.299 | 3.399
+68894,2,1,2,1,"us-131, exit 97, rockford, MI",rockford mobil mart,3.299 | 3.599
+68991,5,1,5,2,"i-90/us-395, exit 221 & sr-261, ritzville, WA",loves travel stop #514 | loves travel stops #514,3.919 | 3.959 | 3.989 | 4.019 | 4.049
+69031,2,1,2,2,"i-20, exit 42 & us-285, pecos, TX",loves travel stop #492 | loves travel stops #492,3.449 | 3.455
+69032,6,1,6,1,"highway 11/17, pass lake, ON",flying j #866,4.3415277 | 4.89740997 | 4.89957219 | 4.90101472 | 4.90860199 | 4.90932581
+69046,5,1,5,1,"i-96, exit 4 & us-31, muskegon, MI",speedway #6303,3.279 | 3.299 | 3.319 | 3.359 | 3.379
+69051,3,1,2,2,"i-64, exit 23 & sr-4, mascoutah, IL",pilot #1225 | pilot travel center #1225,3.799 | 3.859
+69052,2,1,2,2,"us-93, wikieup, AZ",pilot #1193 | pilot dealer #1193,3.839 | 3.899
+69053,2,1,1,2,"us-60, wittmann, AZ",pilot #1192 | pilot dealer #1192,4.899
+69055,2,1,1,2,"us-301 & sr-200, waldo, FL",pilot dealer #1058 | pilot travel center #1058,3.799
+69057,2,1,2,1,"us-45/sr-15, fairfield, IL",mach one food shop #18,3.729 | 3.759
+69058,2,1,2,1,"sr-53, joliet, IL",food n fuel,3.499 | 3.599
+69073,2,1,2,2,"i-15, exit 260 & sr-77, springville, UT",loves travel center #518 | loves travel stop #518,3.689 | 3.809
+69102,2,1,2,1,"i-57, exit 250 & us-36, rantoul, IL",circle k #4701445,3.599 | 3.799
+69112,3,1,3,1,"i-39, exit 54, oglesby, IL",loves travel stop #529,3.389 | 3.489 | 3.589
+69151,2,1,1,2,"i-70, exit 26 & us-50, grand junction, CO",pilot #592 | pilot travel center #592,3.999
+69153,2,1,1,2,"i-65, exit 304 & sr-69/cr-437, cullman, AL",pilot #1550 | pilot travel center #1550,3.859
+69185,2,1,1,2,"us-258 & us-58, franklin, VA",loves travel stop #560 | loves travel stops #560,3.889
+69218,2,1,2,1,"i-86, exit 41 & us-17/15, campbell, NY",dandy mini mart #58,3.899 | 3.999
+69261,3,1,3,1,"sr-83, bensenville, IL",thorntons #314,3.409 | 3.449 | 3.459
+69295,6,1,6,1,"hwy 11 s & railway st, davidson, SK",flying j #864,4.89740997 | 4.89849084 | 4.89957219 | 4.90101472 | 4.90860199 | 4.90932581
+69307,4,1,4,1,"i-55 exit 30 & sr-140, hamel, IL",loves travel stop #578,3.419 | 3.429 | 3.569 | 3.689
+69315,3,1,3,1,"i-70, exit 147 & sr-1, marshall, IL",road ranger #269,3.249 | 3.309 | 3.449
+69333,3,1,3,1,"us-131, exit 64, wayland, MI",speedway #3578,3.499 | 3.599 | 3.699
+69359,3,1,3,1,"tch, medicine hat, AB",petro-canada,4.09179735 | 4.09933844 | 4.09994293
+69362,2,1,2,1,"us-31, hart, MI",hart marathon,3.449 | 3.499
+69383,2,1,2,1,"alaska hwy, mile 635, watson lake, YT",petro-canada,4.4900174 | 4.4906795
+69390,2,1,2,1,"i-57, exit 283 & us-24, gilman, IL",minit mart #600625,3.399 | 3.489
+69497,3,1,3,1,"i-70 & exit 129, sr-49, casey, IL",mach one food shop #10,3.199 | 3.299 | 3.499
+69542,5,1,4,2,"i-57, exit 353, alsip, IL",pilot #1030 | pilot travel center #1030,3.359 | 3.459 | 3.499 | 3.599
+69553,3,1,3,1,"us-30, oswego, IL",speedway #2120,3.249 | 3.259 | 3.299
+69565,2,1,2,1,"i-196, exit 49, holland, MI",pilot #1021,3.999 | 4.099
+69566,2,1,1,2,"i-80, exit 132b & sr-53, joliet, IL",pilot #1024 | pilot travel center #1024,3.799
+69586,6,1,6,1,"tch-17, sault ste marie, ON",flying j #853,4.45193778 | 4.45292033 | 4.45390331 | 4.45521463 | 4.46211176 | 4.46276974
+69594,2,1,2,1,"us-30 & cr-36, plainfield, IL",speedway #8480,3.279 | 3.339
+69596,2,1,2,1,"sr-72, des plaines, IL",speedway #4250,3.289 | 3.499
+69634,6,1,6,1,"hwy 1 & hwy 46, balgonie, SK",flying j #863,4.5076218 | 4.50861664 | 4.50961192 | 4.51093964 | 4.51792304 | 4.51858925
+69636,4,1,4,1,"i-55, exit 240, wilmington, IL",petro wilmington,3.399 | 3.449 | 3.499 | 3.539
+69637,4,1,3,2,"sr-64 & cr-23, carol stream, IL",pilot #1041 | pilot travel center #1041,3.699 | 3.759 | 3.799
+69646,2,1,2,2,"i-10, exit 19, quartzsite, AZ",arco dba one9 #1258 | arco one9,3.359 | 3.379
+69647,2,1,2,1,"sr-25, batavia, IL",speedway #6207,3.599 | 3.699
+69670,2,1,2,1,"i-90, exit b3 & sr-22, canaan, NY",loves travel stop #611,3.979 | 3.989
+69680,2,1,1,2,"i-55 exit 283, bridgeview, IL",pilot #1042 | pilot travel center #1042,3.799
+69681,2,1,2,2,"i-20, exit168 & sr-77, lincoln, AL",pilot #1549 | pilot travel center #1549,3.109 | 3.199
+69686,3,1,3,1,"sr-125 & sr-78, virginia, IL",caseys #3472,3.659 | 3.759 | 3.799
+69711,2,1,2,2,"i-295, exit 25, jacksonville, FL",pilot #1047 | pilot travel center #1047,3.359 | 3.384
+69720,2,1,1,2,"us-27 & sr-80, south bay, FL",pilot #1046 | pilot travel center #1046,3.799
+69803,2,1,2,1,"i-55, exit 248 & us-6, channahon, IL",thorntons #319,3.249 | 3.299
+69819,2,1,2,2,"sr-18 & sr-5, marion, IN",flying j #1086 | flying j travel plaza #1086,3.489 | 3.649
+69837,4,1,4,1,"i-94, exit 73b & us-6, south holland, IL",loves travel stop #606,3.329 | 3.449 | 3.489 | 3.549
+69861,3,1,3,1,"i-57, exit 53, marion, IL",hucks food & fuel #379,2.929 | 2.999 | 3.549
+69874,2,1,2,1,"i-72, exit 64 & us-67, jacksonville, IL",loves travel stop #687,3.489 | 3.589
+69880,2,1,2,1,"i-290, exit 13a, franklin park, IL",speedway #6809,3.329 | 3.379
+69895,3,1,3,1,"i-80, exit 122, minooka, IL",shell,3.149 | 3.199 | 3.249
+69921,5,1,5,1,"i-70, exit 119 & sr-130, greenup, IL",loves travel stop #688,3.289 | 3.349 | 3.389 | 3.449 | 3.489
+70007,2,1,1,2,"i-95, exit 201 & cr-524, cocoa, FL",flying j #1096 | flying j travel plaza #1096,3.699
+70026,2,1,2,1,"i-80 exit 73, peru, IL",speedway #8883,3.149 | 3.199
+70027,2,1,2,1,"sr-31, south elgin, IL",speedway #8851,3.559 | 3.659
+70080,2,1,1,2,"sr-25, rochester, IN",flying j #1117 | flying j travel plaza #1117,3.859
+70084,2,1,2,1,"sr-131, waukegan, IL",speedway #4440,3.659 | 3.789
+70085,5,1,4,2,"sr-83, bensenville, IL",pilot #1114 | pilot travel center #1114,3.389 | 3.559 | 3.599 | 3.659
+70091,2,1,2,1,"i-70 & i-57 exit 159, effingham, IL",speedway #7503,3.199 | 3.299
+70106,2,1,2,2,"i-35, exit 308, troy, TX",loves travel stop #719 | loves travel stops #719,3.159 | 3.167
+70108,2,1,2,1,"sr-50 & sr-83, midlothian, IL",ricky rockets fuel center,3.099 | 3.199
+70131,6,1,2,1,"sr-64, lombard, IL",thorntons #323,3.299 | 3.349
+70146,4,1,4,1,"i-90, exit 291a, spokane, WA",maverik country store #567,3.969 | 3.979 | 3.989 | 3.999
+70161,6,1,6,1,"hwy 75 & pr-305, ste agathe, MB",flying j #839,4.25704369 | 4.25798323 | 4.25892318 | 4.26017709 | 4.26677228 | 4.26740146
+70172,2,1,2,1,"i-57 & sr-14, benton, IL",mach 1 #3,3.379 | 3.599
+70180,2,1,2,1,"sr-83, bensenville, IL",gulf,3.059 | 3.099
+70216,2,1,2,2,"i-25 & sr-105, monument, CO",pilot #1110 | pilot travel center #1110,3.579 | 3.639
+70221,2,1,1,2,"cr-70 e, cedar rapids, IA",pilot #1092 | pilot travel center #1092,3.779
+70223,3,1,3,1,"i-75, exit 116, flint, MI",speedway #8749,3.089 | 3.259 | 3.289
+70255,2,1,2,1,"sr-55, cadillac, MI",j&h  family store #152,3.259 | 3.559
+70256,2,1,1,2,"sr-60, bartow, FL",pilot #1128 | pilot travel center #1128,3.599
+70281,6,1,6,1,"i-75, exit 18, monroe, MI",loves travel stop #645,3.239 | 3.339 | 3.389 | 3.429 | 3.489 | 3.549
+70283,3,1,3,1,"us-12 & sr-120, round lake, IL",speedway #3996,3.399 | 3.449 | 3.479
+70290,6,1,6,1,"tch 1, medicine hat, AB",flying j #868,4.61898985 | 4.62000927 | 4.62102914 | 4.62238967 | 4.6295456 | 4.63022827
+70299,3,1,1,3,"i-295, exit 41 & sr-105, jacksonville, FL",mr fuel dba pilot express #1149 | mr fuel travel center dba pilot express #1149 | pilot express #1149,3.239
+70300,2,1,1,2,"i-10 & us-60, phoenix, AZ",pilot #1194 | pilot dealer #1194,6.039
+70321,4,1,4,2,"sr-171 & sr-78, brawley, CA",pilot #1132 | pilot travel center #1132,4.759 | 4.799 | 4.859 | 4.899
+70323,3,1,3,1,"i-74 exit 206, oakwood, IL",loves travel stop #750,3.389 | 3.489 | 3.589
+70328,3,1,3,1,"us-12 & us-45, franklin park, IL",thorntons #7,3.329 | 3.379 | 3.679
+70332,3,1,3,1,"hwy 10 & hwy 9, inglewood, ON",flying j #1201,4.20135966 | 4.20228691 | 4.20445208
+70339,6,1,6,1,"hwy 3, jaffray, BC",flying j #1197,4.78604192 | 4.78709821 | 4.78815497 | 4.7895647 | 4.79697943 | 4.79768679
+70359,2,1,2,2,"i-15, exit 9   3, littlefield, AZ",pilot # 1185 | pilot dealer #1185,3.689 | 3.709
+70374,2,1,2,1,"i-72 & sr-121, decatur, IL",loves travel stop #746,3.449 | 3.489
+70391,2,1,2,1,"i-57 exit 65, west frankfort, IL",mach 1 #12,3.199 | 3.299
+70406,2,1,2,1,"sr-251, rochelle, IL",loves travel stop #754,3.749 | 3.849
+70407,3,1,3,1,"i-495, exit 57, islandia, NY",bolla market,3.539 | 3.599 | 3.639
+70408,3,1,3,1,"i-495, exit 64, medford, NY",bolla market,3.539 | 3.639 | 4.039
+70423,5,1,5,1,"i-90 & us-20, hampshire, IL",loves travel stop #763,3.449 | 3.459 | 3.489 | 3.549 | 3.649
+70424,5,1,5,1,"i-75, exit 144a, bridgeport, MI",loves travel stop #743,3.279 | 3.289 | 3.389 | 3.479 | 3.589
+70432,2,1,2,1,"sr-43, frankfort, IL",gas n wash,3.499 | 3.599
+70447,2,1,2,1,"i-84, exit 3 & us-6, new hampton, NY",84 quik stop,3.459 | 3.699
+70452,4,1,4,1,"sr-78, westmorland, CA",loves travel stop #749,4.779 | 4.789 | 4.849 | 4.889
+70483,2,1,2,1,"sr-27 & cr-47, copiague, NY",bolla market,3.399 | 3.439
+70539,5,1,3,2,"i-70/sr-1, exit 147, marshall, IL",pilot #1174 | pilot travel center #1174,3.299 | 3.359 | 3.499
+70560,2,1,2,2,"i-8, exit 42, tacna, AZ",pilot #1235 | pilot dealer #1235,3.599 | 3.659
+70563,2,1,2,2,"us-93 & cr-145, willow beach, AZ",pilot #1234 | pilot dealer #1234,3.839 | 3.899
+70577,2,1,2,1,"us-30, crest hill, IL",speedway #3715,3.299 | 3.359
+70595,3,1,3,1,"i-74, exit 206, oakwood, IL",speedway #6509,3.199 | 3.299 | 3.349
+70605,2,1,2,1,"i-55 & sr-50, exit 286, cicero, IL",speedway #1042,3.569 | 3.599
+70607,2,1,2,1,"i-55 & us-6, exit 24b, channahon, IL",speedway #8544,3.249 | 3.299
+70612,3,1,3,1,"i-90 exit 101, thorp, WA",shrees truck stop #2,3.809 | 3.839 | 3.859
+70623,2,1,2,1,"i-55, exit 267 & sr-53, bolingbrook, IL",speedway #1127,3.299 | 3.589
+70628,4,1,4,1,"i-90, exit 106, ellensburg, WA",pilot #1195,3.839 | 3.859 | 3.899 | 3.959
+70652,3,1,3,1,"i-57 exit 94, mount vernon, IL",roadys mach 1 #14,3.099 | 3.199 | 3.299
+70653,2,1,2,1,"i-74 exit 215a & sr-1, tilton, IL",mach 1 #24,3.199 | 3.299
+70654,2,1,2,2,"i-10 exit 378, san simon, AZ",pilot #1269 | pilot dealer #1269,3.309 | 3.334
+70656,4,1,4,1,"us-23, exit 25, milan, MI",loves travel stop #757,3.489 | 3.569 | 3.579 | 3.649
+70663,2,1,2,1,"us-45/us-52, bourbonnais, IL",lennys gas n wash bourbonnais,3.299 | 3.399
+70682,4,1,4,1,"i-255/us-50, exit 15, east saint louis, IL",loves travel stop #758,3.379 | 3.489 | 3.589 | 3.689
+70705,3,1,3,1,"sr-48 & cr-10, morrisonville, IL",caseys #3464,3.759 | 3.959 | 3.999
+70714,2,1,1,2,"us-89, page, AZ",pilot dealer #1281 | pilot travel center #1281,3.999
+70731,2,1,1,2,"il-38 e, rochelle, IL",pilot #1181 | pilot travel centers #1181,3.759
+70735,5,1,3,1,"sr-267/sr-111, brighton, IL",caseys #1778,3.239 | 3.279 | 3.299
+70740,2,1,2,1,"i-70, exit 82 & sr 128, altamont, IL",jack flash,3.099 | 3.199
+70744,3,1,3,1,"i-80 exit 81, utica, IL",caseys #3686,2.969 | 2.999 | 3.159
+70764,3,1,3,1,"i-51, exit 48 & sr-251, tonica, IL",caseys #3856,3.069 | 3.099 | 3.199
+70768,3,1,3,1,"sr-29, south pekin, IL",caseys #3497,3.619 | 3.679 | 3.699
+70793,2,1,2,2,"i-70, exit 160, green river, UT",loves travel stop #119 | loves travel stops #119,3.299 | 3.391
+70877,2,1,2,1,"us-41, exit 1a, wadsworth, IL",loves travel stop #770,3.759 | 3.819
+71021,2,1,2,1,"i-39 & hwy 23, exit 54, oglesby, IL",amoco,3.199 | 3.249
+71024,3,1,3,1,"us-34/us-67, monmouth, IL",loves travel stop #804,3.349 | 3.389 | 3.449
+71053,2,1,2,1,"i-57, exit 45 & sr-148, marion, IL",road ranger #279,3.379 | 3.699
+71064,3,1,3,1,"i-57 exit 212, tuscola, IL",loves travel stop #798,3.289 | 3.389 | 3.489
+71073,2,1,2,1,"i-57 exit 54b, marion, IL",loves travel stop #803,3.739 | 3.749
+71080,2,1,2,1,"i-90 & us-20, irving, NY",big indian smoke shop,2.929 | 3.029
+71086,2,1,2,1,"sr-59 & sr-38, west chicago, IL",thorntons #318,3.649 | 3.699
+71087,2,1,2,1,"i-90, exit 176, moses lake, WA",half sun travel plaza,3.569 | 4.029
+71097,2,1,2,1,"i-55, exit 267 & sr-53, romeoville, IL",thorntons #329,3.309 | 3.359
+71099,4,1,4,1,"i-57, exit 335 & sr-50, monee, IL",thorntons #336,3.349 | 3.399 | 3.409 | 3.459
+71101,2,1,2,1,"i-55, exit 244 & sr-53, elwood, IL",food n fuel,3.499 | 3.599
+71118,2,1,2,1,"i-35/us-51, exit 3 & cr-9, roscoe, IL",thorntons #0331,3.419 | 3.469
+71123,2,1,1,2,"i-10, exit 203, eloy, AZ",one9 xpress fuel #1264 | xpress fuel dba one9 #1264,3.139
+71141,2,1,2,1,"i-55, exit 178 & cr-23, lexington, IL",caseys #3901,3.339 | 3.359
+71142,4,1,4,1,"us-20 & sr-2, rockford, IL",loves travel stop #775,3.229 | 3.269 | 3.289 | 3.349
+71151,6,1,4,1,"us-50 & sr-130, olney, IL",loves travel stop #880,3.189 | 3.289 | 3.339 | 3.389
+71152,2,1,2,2,"us-24, exit 41, napoleon, OH",loves travel stop #841 | loves travel stops #841,3.689 | 3.705
+71160,2,1,2,1,"i-96, exit 46  & sr-6, exit 15, caledonia, MI",circle k #4706316,3.639 | 3.699
+71167,5,1,5,1,"i-55, exit 247, channahon, IL",loves travel stop #768,3.349 | 3.389 | 3.449 | 3.489 | 3.549
+71190,2,1,2,2,"i-80/us-30, exit 85 & sr-374, green river, WY",loves travel stop #888 | loves travel stops #888,3.589 | 3.707
+71207,3,1,3,1,"i-80, exit 148b & sr-43, tinley park, IL",gas n wash,3.499 | 3.599 | 3.679
+71267,3,1,3,1,"us-131/sr-43, exit 44, kalamazoo, MI",loves travel stop #878,3.589 | 3.649 | 3.689
+71281,2,1,1,2,"i-40, exit 25, yucca, AZ",pride (one9 fuel network) #1213 | pride travel center dba one9 #1213,3.559
+71291,4,1,3,2,"i-57, exit 116, salem, IL",hucks food & fuel #351 | hucks food & fuel #351 dba one9 #1286,3.099 | 3.139 | 3.239
+71300,2,1,2,1,"i-94, exit 145, jackson, MI",speedway #1407,3.549 | 3.599
+71318,6,1,6,1,"sr-83, elk grove village, IL",loves travel stop  #800,3.379 | 3.449 | 3.489 | 3.549 | 3.589 | 3.649
+71330,2,1,2,1,"sr- 31 & cr-59, jordan, NY",jordan mini mart,3.799 | 3.859
+71386,4,1,4,1,"sr-1 & sr-9, hoopeston, IL",caseys #3952,3.189 | 3.239 | 3.249 | 3.259
+71390,3,1,3,1,"i-270 exit 6b, granite city, IL",speedway #7269,3.379 | 3.459 | 3.519
+71392,2,1,2,1,"sr 17 & sr 1, grant park, IL",loves travel stop #834,3.329 | 3.379
+71440,4,1,4,1,"i-90, exit 289 & sr-27, spokane, WA",maverik country store #667,3.969 | 3.979 | 3.989 | 3.999
+71486,2,1,1,2,"us-50/us-150 & us-41 bus, vincennes, IN",hucks food & fuel #338 | hucks food & fuel #338 dba pilot dealer #1294,3.959
+71487,2,1,2,2,"i-15, exit 163 & sr-99, fillmore, UT",loves travel stop #835 | loves travel stops #835,3.599 | 3.685
+71515,4,1,4,1,"i-64 & sr-37, exit 80, mount vernon, IL",loves travel stop #824,3.349 | 3.389 | 3.449 | 3.589
+71586,2,1,2,1,"us-9 & sr-23, livingston, NY",alltown fresh,3.659 | 3.699
+71602,6,1,6,1,"hwy-401, exit 10 & cr-11, oldcastle, ON",shell,3.95078155 | 3.95252583 | 3.95368953 | 4.45292033 | 4.46211176 | 4.46276974
+71682,3,1,3,1,"sr 83, sr 50, i-294, alsip, IL",gas n wash,3.299 | 3.399 | 3.499
+71694,2,1,2,1,"i-96, exit 19, coopersville, MI",j&h family store,3.499 | 3.599
+71713,2,1,2,2,"i-555, exit 39, jonesboro, AR",pilot #1383 | pilot dealer #1383,3.439 | 3.489
+71735,2,1,1,2,"us-395, pasco, WA",love's #811 | loves travel stop #811,4.589
+71774,3,1,3,1,"1020 5th st, carrollton, IL",caseys #4292,3.239 | 3.289 | 3.429
+71794,5,1,5,1,"us-51 & us-2, ironwood, MI",kwik trip #1174,3.139 | 3.159 | 3.179 | 3.459 | 3.479
+71818,3,1,3,1,"i-72 exit 108, riverton, IL",ta express riverton #433,3.409 | 3.439 | 3.469
+71826,5,1,5,1,"us-2, bessemer, MI",kwik trip #1183,3.139 | 3.159 | 3.179 | 3.459 | 3.479
+71830,2,1,1,2,"i-40/us-63, exit 216 & us-49, brinkley, AR",one9 #1330 | one9 travel center #1330,3.199
+71898,2,1,2,1,"i-55 exit 165, normal, IL",loves travel stop #867,3.389 | 3.489
+72046,2,1,2,2,"us-30 & us-95, fruitland, ID",chevron | chevron dba one9 #1429,3.349 | 3.39233333
+72113,2,1,2,1,"us-6 & cr-4, new lenox, IL",food n fuel,3.399 | 3.499
+72118,6,1,1,1,"i-355 & sr-7, homer glen, IL",gas n wash,3.599
+72119,2,1,2,1,"sr-50, berwyn, IL",gas n wash cicero,3.569 | 3.599
+72199,2,1,1,2,"i-270 exit 22b, hazelwood, MO",mpc #99a | zx,3.059
+72206,2,1,2,1,"i-294 & us-45, melrose park, IL",northlake bp,3.599 | 3.699
+72207,2,1,2,1,"i-294, alsip, IL",nzt,3.389 | 3.589
+72213,6,1,6,1,"hwy 89 & hwy 400, cookstown, ON",petro-canada,3.72886824 | 3.8132543 | 3.84875514 | 3.98155204 | 4.00646558 | 4.09933844
+72232,2,1,2,1,"i-294 & us-12, hickory hills, IL",ricky rockets fuel,3.899 | 3.999
+72251,2,1,2,1,"i-94 & us-12, detroit, MI",shell,3.699 | 3.899
+72293,2,1,1,2,"i-10 & sr-71, marianna, FL",one9 #1402 | sunstop inland dba one9 #1402,3.299
+72314,2,1,2,1,"sr-59 & sr-56, warrenville, IL",thorntons #0333,3.549 | 3.599
+72315,2,1,2,1,"us-14 & sr-31, crystal lake, IL",thorntons #221343,3.449 | 3.499
+72316,2,1,2,1,"sr-120, mchenry, IL",thorntons #221344,3.649 | 3.699
+72318,2,1,2,1,"i-55 & sr-50, cicero, IL",thorntons #330,3.549 | 3.599
+72319,2,1,2,1,"i-55 & sr-50, cicero, IL",thorntons #5,3.599 | 3.649
+72340,2,1,2,1,"us-6, channahon, IL",warren oil,3.629 | 3.779
+72348,3,1,3,1,"i-294, exit 25, hinsdale, IL",7-eleven #34718,3.719 | 3.739 | 3.839
+72349,3,1,3,1,"i-90, exit 24, belvidere, IL",7-eleven #34713,3.659 | 3.739 | 3.879
+72410,2,1,2,1,"i-90 exit 15 & us-20 bus, rockford, IL",kelleys market,2.969 | 3.119
+72436,4,1,4,1,"sr-390 &sr-53, itasca, IL",ricky rockets,3.399 | 3.499 | 3.559 | 3.579
+72438,5,1,5,1,"i-290 exit 18a, bellwood, IL",quiktrip #7208,3.079 | 3.099 | 3.199 | 3.249 | 3.279
+72471,2,1,2,1,"i-55 exit 263, bolingbrook, IL",thorntons #221335,3.649 | 3.699
+72499,3,1,3,3,"i-10, bowie, AZ",bowie travel center | bowie travel center chevron dba one9 #1411 | one9 dba bowie travel center,3.014 | 3.059 | 3.099
+72500,2,1,2,1,"us 34, plano, IL",gas n wash,3.499 | 3.599
+72501,5,1,5,1,"i-80, exit 75 &sr-251, peru, IL",quiktrip #7203,2.969 | 2.999 | 3.099 | 3.159 | 3.249
+72560,2,1,2,1,"us 131 & us 12, white pigeon, MI",amoco,3.559 | 3.599
+72571,3,1,3,1,"i-82 exit 33, yakima, WA",maverik #719,3.899 | 3.909 | 3.929
+72572,2,1,2,2,"i-76 exit 21, brighton, CO",good 2 go #713 dba one9 #1432 | good 2 go #713/one9 #1432,3.199 | 3.269
+72577,3,1,3,1,"i-80, exit 161, lansing, IL",quiktrip #7205,3.079 | 3.179 | 3.249
+72582,2,1,2,1,"sr-12 & sr-5a, utica, NY",fastrac market #500242,3.899 | 3.999
+72585,2,1,2,1,"i-94, exit 16, libertyville, IL",gas n wash green oaks,3.559 | 3.599
+72592,2,1,2,1,"us-45 & i-57, effingham, IL",quiktrip #7191,2.999 | 3.199
+72623,4,1,4,1,"us-6, joliet, IL",lennys food n fuel,3.299 | 3.399 | 3.499 | 3.659
+72631,6,1,2,1,"i-355 & sr-7, homer glen, IL",thorntons #221348,3.849 | 3.899
+72674,3,1,3,1,"i-64 exit 94, mount vernon, IL",quiktrip #7190,3.099 | 3.199 | 3.399
+72677,3,1,3,1,"sr 2 e, iron mountain, MI",kwik trip #1256,3.279 | 3.289 | 3.399
+72699,3,1,3,1,"i-355, exit 29, addison, IL",quiktrip #7195,3.079 | 3.179 | 3.269
+72715,2,1,2,2,"i-40, exit 28, yucca, AZ",flying j #1372 | flying j travel plaza #1372,3.849 | 3.999
+72743,2,1,2,1,"i-57 & sr-25, peotone, IL",peotone travel center,3.459 | 3.499
+72763,2,1,2,1,"sr-5/sr-13, canastota, NY",fastrac market #500270,4.349 | 4.449
+72765,2,1,2,1,"sr-104 & cr-256, wolcott, NY",fastrac market #500203,3.799 | 3.819
+72768,2,1,2,1,"i-57 exit 318, bourbonnais, IL",road ranger #287,3.339 | 3.379
+72779,3,1,3,1,"i-90/i-39, exit 1 & sr-75, south beloit, IL",kwik trip #1276,3.299 | 3.449 | 3.469
+72785,2,1,2,1,"us 30, crest hill, IL",gas n wash,3.299 | 3.359
+72796,2,1,2,2,"sr-303, exit 107, litchfield park, AZ",pilot #1399 | pilot dealer #1399,3.584 | 3.599
+72799,2,1,2,1,"i-88 & sr-26, exit 54, dixon, IL",caseys #4384,3.479 | 3.499
+72815,3,1,3,1,"i-74 exit 182, champaign, IL",quiktrip #7194,3.099 | 3.199 | 3.299
+72855,2,1,2,1,"sr 59, plainfield, IL",gas n wash,3.559 | 3.599
+72873,4,1,4,1,"i-39 exit 15 & us 20, rockford, IL",quiktrip #7206,2.969 | 3.019 | 3.119 | 3.199
+72891,2,1,2,1,"i-57, exit 354, alsip, IL",gas n wash,3.399 | 3.599
+72917,5,1,5,1,"hwy-407, exit 126 & cr-4, mississauga, ON",petro-canada,3.58962746 | 3.59147696 | 3.64612848 | 3.65284821 | 3.65338686
+72926,3,1,3,1,"us-31 & us-10, scottville, MI",amoco,3.359 | 3.379 | 3.399
+72958,3,1,3,1,"sr-16, pana, IL",jack flash pana,3.099 | 3.159 | 3.199
+72970,3,1,3,1,"i-96, exit 26, grand rapids, MI",pac pride,3.659 | 3.679 | 3.729
+72979,2,1,2,1,"i-57, exit 312, kankakee, IL",ricky rockets,3.379 | 3.399
+72985,2,1,2,1,"sr-64, villa park, IL",the pride of villa park,3.299 | 3.349
+72988,2,1,2,1,"us-12, lake zurich, IL",thorntons #221354,3.349 | 3.399
+73026,3,1,3,1,"sr-171, lemont, IL",gas n wash,3.299 | 3.499 | 3.599
+73030,3,1,3,1,"i-90 exit 25, belvidere, IL",speed trek travel center,3.699 | 3.799 | 3.899
+73045,2,1,2,1,"us-395, spokane, WA",maverik #717,3.979 | 3.999
+73072,3,1,3,1,"i-57, exit 337 & sr-50, university park, IL",quiktrip #7204,3.079 | 3.179 | 3.249
+73078,2,1,2,1,"i-10, exit 146, coachella, CA",shelee's travel center,3.949 | 3.959
+73079,2,1,2,2,"i-10 exit 160, chandler, AZ",pilot #1433 | pilot dealer #1433,3.499 | 3.504
+73088,2,1,2,2,"i-16 exit  143, ellabell, GA",pilot #1390 | pilot travel center #1390,3.28566666 | 3.30566666
+73093,2,1,2,1,"i-355 exit 7, lockport, IL",gas n wash,3.399 | 3.499
+73094,2,1,2,1,"us-24, taylor, MI",marathon,3.499 | 3.539

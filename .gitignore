@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+
+venv/
+__pycache__/
+*.py[cod]
+db.sqlite3
+
+/home/allwin96/django-projects/myproject/fuel-route-optimizer/PROJECT_PRESENTATION.md

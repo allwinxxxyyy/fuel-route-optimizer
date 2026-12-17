@@ -1,0 +1,254 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#eef1f4">
+    <title>Fuel Route Optimizer</title>
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="{% static 'api/map.css' %}?v=9">
+</head>
+<body>
+    <div id="landingView" class="landing-view">
+        <header class="site-header">
+            <a class="brand" href="/" aria-label="Fuel Route Optimizer home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 36 36" role="presentation">
+                        <path d="M18 3.5 31 11v14L18 32.5 5 25V11L18 3.5Z"></path>
+                        <path d="m18 10 5 8-5 8-5-8 5-8Z"></path>
+                        <circle cx="18" cy="18" r="2"></circle>
+                    </svg>
+                </span>
+                <span class="brand-wordmark">
+                    <strong>FUEL / ROUTE</strong>
+                    <small>FLEET OPERATIONS</small>
+                </span>
+            </a>
+            <span class="header-caption">Fleet routing and fuel intelligence.</span>
+            <a class="header-link" href="#accessCard">Open the planner <span aria-hidden="true">↗</span></a>
+        </header>
+
+        <main class="landing-main">
+            <div class="landing-grid">
+                <section class="hero-panel" aria-labelledby="heroTitle">
+                    <div class="hero-copy">
+                        <p class="eyebrow"><span class="eyebrow-rule"></span> FLEET OPERATIONS · ROUTE 01</p>
+                        <h1 id="heroTitle">Move every load<br>with <em>intent.</em></h1>
+                        <p class="hero-description">
+                            Plan practical truck routes, compare fuel stops, and
+                            understand the operating cost of every journey.
+                        </p>
+                        <div class="hero-principles" aria-label="Planner benefits">
+                            <div>
+                                <span class="principle-number">01</span>
+                                <span>Route<br>efficiency</span>
+                            </div>
+                            <div>
+                                <span class="principle-number">02</span>
+                                <span>Fuel cost<br>control</span>
+                            </div>
+                            <div>
+                                <span class="principle-number">03</span>
+                                <span>Trip cost<br>visibility</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="route-illustration" aria-hidden="true">
+                        <svg viewBox="0 0 650 300" preserveAspectRatio="xMidYMid meet">
+                            <path class="contour contour-one" d="M-20 73c67-31 105 13 168-11s94-48 160-19 94 13 151-8 99-2 211-37"></path>
+                            <path class="contour contour-two" d="M-18 113c70-29 108 14 170-9s97-48 161-19 92 14 150-8 101-3 210-38"></path>
+                            <path class="contour contour-three" d="M-16 154c72-28 108 16 171-8s96-49 160-20 94 14 151-8 99-4 209-39"></path>
+                            <path class="contour contour-four" d="M-14 195c73-27 110 17 173-7s95-50 160-21 94 15 151-8 100-4 208-40"></path>
+                            <path class="contour contour-five" d="M-12 236c74-26 111 18 174-6s94-51 159-22 95 15 152-8 99-5 207-41"></path>
+                            <path class="road-line" d="M58 226c55-68 100-14 153-83s93-62 137-19 86 69 124 17 77-37 124-96"></path>
+                            <path class="journey-line" d="M58 226c55-68 100-14 153-83s93-62 137-19 86 69 124 17 77-37 124-96"></path>
+                            <circle class="journey-point" cx="58" cy="226" r="6"></circle>
+                            <circle class="journey-point journey-point-end" cx="596" cy="45" r="6"></circle>
+                            <g class="truck-mark" transform="translate(312 116)">
+                                <path class="truck-body" d="M0 8h28v21H0zM28 15h13l9 9v5H28z"></path>
+                                <path class="truck-window" d="M32 18v6h11l-6-6z"></path>
+                                <circle class="truck-wheel" cx="10" cy="31" r="4"></circle>
+                                <circle class="truck-wheel" cx="39" cy="31" r="4"></circle>
+                            </g>
+                        </svg>
+                        <span class="map-label map-label-start">ORIGIN</span>
+                        <span class="map-label map-label-end">DELIVERY</span>
+                    </div>
+                    <span class="hero-index">FR — 001</span>
+                </section>
+
+                <section id="accessCard" class="access-panel" aria-labelledby="accessTitle">
+                    <div class="access-heading">
+                        <p class="eyebrow">DISPATCH PORTAL</p>
+                        <h2 id="accessTitle">Welcome to fleet planning.</h2>
+                        <p>Enter your details to open the route desk.</p>
+                    </div>
+
+                    <form id="loginForm" class="login-form">
+                        <div class="field-group">
+                            <label for="loginEmail">Work email</label>
+                            <input id="loginEmail" name="email" type="email"
+                                   placeholder="name@example.com" autocomplete="email" required>
+                        </div>
+                        <div class="field-group">
+                            <label for="loginPassword">Password</label>
+                            <input id="loginPassword" name="password" type="password"
+                                   placeholder="Enter any password" autocomplete="current-password" required>
+                        </div>
+                        <p id="authError" class="auth-error" role="alert" hidden></p>
+                        <button class="primary-button login-button" type="submit">
+                            Open route desk
+                            <span aria-hidden="true">→</span>
+                        </button>
+                    </form>
+
+                    <p class="prototype-note">
+                        <span class="note-mark" aria-hidden="true">i</span>
+                        Prototype access only. Email is not verified and any non-empty
+                        password is accepted. No credentials are saved or sent.
+                    </p>
+
+                    <div class="access-footer">
+                        <span>DEMO ACCESS</span>
+                        <span>FUEL ROUTE OPTIMIZER</span>
+                    </div>
+                </section>
+            </div>
+
+            <footer class="landing-footer">
+                <span>Built for better-planned miles.</span>
+                <span>Fuel prices are estimates from the included dataset.</span>
+            </footer>
+        </main>
+    </div>
+
+    <div id="plannerView" class="planner-view" hidden>
+        <header class="app-header">
+            <a class="brand" href="/" aria-label="Fuel Route Optimizer home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 36 36" role="presentation">
+                        <path d="M18 3.5 31 11v14L18 32.5 5 25V11L18 3.5Z"></path>
+                        <path d="m18 10 5 8-5 8-5-8 5-8Z"></path>
+                        <circle cx="18" cy="18" r="2"></circle>
+                    </svg>
+                </span>
+                <span class="brand-wordmark">
+                    <strong>FUEL / ROUTE</strong>
+                    <small>FLEET OPERATIONS</small>
+                </span>
+            </a>
+            <div class="app-header-actions">
+                <span id="signedInEmail" class="signed-in-label">Prototype session</span>
+                <button id="logoutButton" class="text-button" type="button">Sign out</button>
+            </div>
+        </header>
+
+        <main class="app-main">
+            <section class="route-workspace" aria-labelledby="plannerTitle">
+                <div class="planner-intro">
+                    <p class="eyebrow"><span class="eyebrow-rule"></span> DISPATCH / ROUTE PLANNING</p>
+                    <h1 id="plannerTitle">Truck routes, <em>planned with precision.</em></h1>
+                    <p>Set a start and delivery point to build a practical route with cost-conscious fuel stops.</p>
+                </div>
+
+                <form id="routeForm" class="route-form">
+                    <div class="field-group route-field">
+                        <label for="start">Starting point</label>
+                        <input id="start" name="start" type="text"
+                               placeholder="e.g. Austin, TX" autocomplete="street-address" required>
+                    </div>
+                    <span class="route-connector" aria-hidden="true"><span></span></span>
+                    <div class="field-group route-field">
+                        <label for="finish">Delivery point</label>
+                        <input id="finish" name="finish" type="text"
+                               placeholder="e.g. Denver, CO" autocomplete="off" required>
+                    </div>
+                    <button id="optimizeButton" class="primary-button plan-button" type="submit">
+                        Plan route <span aria-hidden="true">→</span>
+                    </button>
+                </form>
+            </section>
+
+            <div id="errorMessage" role="alert" aria-live="polite"></div>
+
+            <section class="map-section" aria-labelledby="mapHeading">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">02 / ROUTE OVERVIEW</p>
+                        <h2 id="mapHeading">Route &amp; delivery map</h2>
+                    </div>
+                    <span id="mapStatus" class="map-status" role="status" aria-live="polite">
+                        Ready to plan
+                    </span>
+                </div>
+                <div id="map">
+                    <div id="mapNotice" role="status" aria-live="polite"></div>
+                </div>
+            </section>
+
+            <footer id="panel">
+                <section class="summary" aria-labelledby="summaryHeading">
+                    <p class="eyebrow">03 / TRIP DETAILS</p>
+                    <h2 id="summaryHeading">Trip summary</h2>
+                    <div class="metrics">
+                        <div class="metric">
+                            <span>Distance</span>
+                            <strong id="distance">--</strong>
+                        </div>
+                        <div class="metric">
+                            <span>Est. trip fuel</span>
+                            <strong id="fuelCost">--</strong>
+                        </div>
+                        <div class="metric">
+                            <span>Stop spend</span>
+                            <strong id="stopSpend">--</strong>
+                        </div>
+                        <div class="metric">
+                            <span>Gallons to buy</span>
+                            <strong id="gallons">--</strong>
+                        </div>
+                        <div class="metric">
+                            <span>Driving time</span>
+                            <strong id="duration">--</strong>
+                        </div>
+                        <div class="metric">
+                            <span>Fuel stops</span>
+                            <strong id="fuelStops">--</strong>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="station-section" aria-labelledby="stationHeading">
+                    <p class="eyebrow">04 / RECOMMENDATIONS</p>
+                    <h2 id="stationHeading">Recommended fuel stops</h2>
+                    <div id="stationList">
+                        <p class="muted">Enter a route to see recommended fuel stops.</p>
+                    </div>
+                </section>
+
+                <section class="ai-section" aria-labelledby="aiHeading">
+                    <p class="eyebrow">05 / JOURNEY NOTES</p>
+                    <h2 id="aiHeading">Trip guidance</h2>
+                    <p id="tripFacts">Plan a route to see the cost and fuel-stop summary.</p>
+                    <p id="aiSummary" role="status" aria-live="polite">
+                        Route guidance will appear after planning a trip.
+                    </p>
+                </section>
+            </footer>
+        </main>
+
+        <div class="app-footer">
+            <span>Fuel Route Optimizer</span>
+            <span>Fuel prices and trip costs are estimates, not live quotes.</span>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="{% static 'api/auth.js' %}?v=2"></script>
+    <script src="{% static 'api/map.js' %}?v=10"></script>
+</body>
+</html>
